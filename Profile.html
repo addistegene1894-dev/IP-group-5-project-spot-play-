@@ -1,272 +1,854 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>My Profile | Spot Play</title>
 
-    <meta name="description" content="Manage your Spot Play account, profile information, subscription, and settings.">
+    <meta name="description"
+          content="Manage your Spot Play account, listening plan, subscription, and payment history.">
 
-    <link rel="icon" href="pics/favicon.png" type="image/png">
+    <link rel="icon" href="Pics/favicon.png" type="image/png">
 </head>
 
 <body>
 
+    <!-- ==================== HEADER ==================== -->
+
     <header>
+
         <h1>Spot Play</h1>
 
-        <nav>
+        <p>Music Made Simple</p>
+
+        <nav aria-label="Main navigation">
+
             <ul>
                 <li><a href="home.html">Home</a></li>
                 <li><a href="library.html">Library</a></li>
-                <li><a href="profile.html">Profile</a></li>
+                <li><a href="profile.html" aria-current="page">Profile</a></li>
+                <li><a href="setting.html">Settings</a></li>
             </ul>
+
         </nav>
+
+        <form action="#profile-content" method="get" role="search">
+
+            <label for="profile-search">Search Spot Play:</label>
+
+            <input type="search"
+                   id="profile-search"
+                   name="search"
+                   placeholder="Search songs, artists, or playlists">
+
+            <button type="submit">Search</button>
+
+        </form>
+
     </header>
 
-    <main>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+
+    <main id="profile-content">
+
         <h1>My Profile</h1>
 
-        <p>Manage your personal information, subscription, and account settings.</p>
+        <p>
+            Manage your personal information, monitor your listening
+            activity, and control your Spot Play subscription.
+        </p>
 
-        <section>
-            <h2>Profile Information</h2>
 
-            <figure>
-                <img src="pics/profile-photo.jpg"
-                     alt="User profile avatar"
-                     width="150"
-                     height="150">
+        <!-- ==================== PROFILE OVERVIEW ==================== -->
 
-                <figcaption>Abebe Kebede</figcaption>
-            </figure>
+        <section id="profile-overview">
 
-            <p><strong>Username:</strong> Abebe Kebede</p>
+            <h2>Account Overview</h2>
 
-            <p><strong>Current Plan:</strong> Free Plan</p>
+            <article>
 
-            <button type="button">Edit Profile</button>
+                <figure>
 
-            <button type="button">Change Photo</button>
-        </section>
+                    <img src="images/profile-photo.jpg"
+                         alt="Profile picture of Abebe Kebede"
+                         width="150">
 
-        <section>
-            <h2>Account Details</h2>
+                    <figcaption>Abebe Kebede</figcaption>
 
-            <dl>
-                <dt>Full Name:</dt>
-                <dd>Abebe Kebede</dd>
+                </figure>
 
-                <dt>Email Address:</dt>
-                <dd>abebe@example.com</dd>
+                <h3>Abebe Kebede</h3>
 
-                <dt>Account ID:</dt>
-                <dd>SP-2026-001</dd>
+                <p><strong>Current Plan:</strong> Free Plan</p>
 
-                <dt>Account Created:</dt>
-                <dd>
+                <p><strong>Account Status:</strong> Active</p>
+
+                <p><strong>Email:</strong> abebe@example.com</p>
+
+                <p><strong>Account ID:</strong> SP-2026-001</p>
+
+                <p>
+                    <strong>Member Since:</strong>
                     <time datetime="2026-01-15">January 15, 2026</time>
-                </dd>
-            </dl>
+                </p>
+
+                <a href="#edit-profile">Edit Profile</a>
+
+            </article>
+
         </section>
 
-        <section>
-            <h2>Edit Profile</h2>
 
-            <form action="#" method="post" enctype="multipart/form-data">
+        <!-- ==================== EDIT PROFILE ==================== -->
+
+        <section id="edit-profile">
+
+            <h2>Edit Personal Information</h2>
+
+            <p>
+                Update your profile information and personal details.
+            </p>
+
+            <form action="#edit-profile" method="get">
 
                 <fieldset>
+
                     <legend>Personal Information</legend>
 
-                    <label for="fullname">Full Name:</label>
-                    <input type="text" id="fullname" name="fullname"
-                           value="Abebe Kebede" required>
+                    <label for="full-name">Full Name:</label>
 
-                    <br><br>
+                    <input type="text"
+                           id="full-name"
+                           name="full-name"
+                           value="Abebe Kebede"
+                           maxlength="60"
+                           required>
+
 
                     <label for="email">Email Address:</label>
-                    <input type="email" id="email" name="email"
-                           value="abebe@example.com" required>
 
-                    <br><br>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           value="abebe@example.com"
+                           required>
+
 
                     <label for="phone">Phone Number:</label>
-                    <input type="tel" id="phone" name="phone"
+
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           placeholder="09XXXXXXXX"
                            pattern="0[79][0-9]{8}"
-                           placeholder="09XXXXXXXX">
+                           title="Enter a valid Ethiopian phone number starting with 07 or 09.">
 
-                    <br><br>
 
-                    <label for="photo">Upload Profile Photo:</label>
-                    <input type="file" id="photo" name="photo"
+                    <label for="profile-picture">
+                        Profile Picture:
+                    </label>
+
+                    <input type="file"
+                           id="profile-picture"
+                           name="profile-picture"
                            accept="image/*">
 
-                    <br><br>
 
                     <label for="bio">About Me:</label>
-                    <textarea id="bio" name="bio" rows="4" cols="40"
-                              placeholder="Write something about yourself"></textarea>
+
+                    <textarea id="bio"
+                              name="bio"
+                              rows="4"
+                              maxlength="300"
+                              placeholder="Tell us something about yourself."></textarea>
+
+
+                    <button type="submit">Save Profile Changes</button>
+
+                    <button type="reset">Reset Form</button>
 
                 </fieldset>
-
-                <br>
-
-                <fieldset>
-                    <legend>Password Information</legend>
-
-                    <label for="password">New Password:</label>
-                    <input type="password" id="password" name="password">
-
-                    <br><br>
-
-                    <label for="confirm-password">Confirm Password:</label>
-                    <input type="password" id="confirm-password"
-                           name="confirm-password">
-
-                </fieldset>
-
-                <br>
-
-                <button type="submit">Save Changes</button>
 
             </form>
-        </section>
-        
-        <section>
-            <h2>Subscription and Listening Quota</h2>
 
-            <p>Current Subscription: <strong>Free Plan</strong></p>
-            <p>You have listened to 18 out of 30 songs this month.</p>
-
-            <label for="listening-progress">Monthly Listening Usage:</label>
-            <progress id="listening-progress" value="18" max="30">18 out of 30</progress>
-            
-            <label for="quota-meter">Quota Usage:</label>
-            <meter id="quota-meter" value="18" min="0" max="30" low="10" high="25" optimum="0">18 out of 30</meter>
-            <p>Your listening quota resets on
-                  <time datetime="2026-12-01">December 1, 2026</time>.
+            <p>
+                <small>
+                    Profile editing is a frontend demonstration.
+                    Changes will be handled through JavaScript
+                    and browser storage in a later development stage.
+                </small>
             </p>
-            
-           <h3>Choose a Subscription Plan</h3>
-
-           <form action="#" method="post">
-               <label for="subscription-plan">Available Plans:</label>
-               <select id="subscription-plan" name="subscription-plan">
-                    <optgroup label="Free Plan">
-                       <option value="free" selected>Free - 30 songs per month</option>
-                    </optgroup>
-
-                    <optgroup label="Paid Plans">
-                       <option value="package">Song Package</option>
-                       <option value="lease">Song Lease</option>
-                       <option value="premium">Premium Subscription</option>
-                    </optgroup>
-                </select>
-
-                <br><br>
-                <button type="submit">Upgrade Plan</button>
-                <button type="button">Cancel Subscription</button>
-            </form>
 
         </section>
 
-        <section>
+
+        <!-- ==================== SUBSCRIPTION AND PLAN ==================== -->
+
+        <section id="subscription">
+
+            <h2>Your Listening Plan</h2>
+
+            <p>
+                View your current listening plan and explore
+                other available options.
+            </p>
+
+
+            <!-- Current Plan -->
+
+            <article>
+
+                <h3>Current Plan: Free</h3>
+
+                <p><strong>Status:</strong> Active</p>
+
+                <p>
+                    Your Free Plan provides 30 music records
+                    every month.
+                </p>
+
+                <label for="profile-usage">
+                    Monthly Music Usage:
+                </label>
+
+                <progress id="profile-usage"
+                          value="18"
+                          max="30">
+                    18 of 30 records used
+                </progress>
+
+                <p>
+                    <strong>18 records used out of 30.</strong>
+                </p>
+
+                <p>12 records remaining this month.</p>
+
+                <p>
+                    Your monthly allowance resets at the
+                    beginning of the next month.
+                </p>
+
+            </article>
+
+
+            <!-- Available Plans -->
+
+            <section id="plans">
+
+                <h2>Explore Available Plans</h2>
+
+                <p>
+                    Choose a listening option that matches
+                    your music needs and budget.
+                </p>
+
+
+                <!-- Free Plan -->
+
+                <article>
+
+                    <h3>Free Plan</h3>
+
+                    <p><strong>Current Plan</strong></p>
+
+                    <ul>
+                        <li>30 music records per month.</li>
+                        <li>One record represents one song.</li>
+                        <li>Monthly allowance reset.</li>
+                        <li>No subscription payment required.</li>
+                    </ul>
+
+                </article>
+
+
+                <!-- Song Packages -->
+
+                <article>
+
+                    <h3>Song Packages</h3>
+
+                    <p>
+                        Purchase additional music records
+                        beyond your free monthly allowance.
+                    </p>
+
+                    <form action="#payment-history" method="get">
+
+                        <fieldset>
+
+                            <legend>Select a Song Package</legend>
+
+                            <label for="package-size">
+                                Number of Music Records:
+                            </label>
+
+                            <select id="package-size"
+                                    name="package-size"
+                                    required>
+
+                                <option value="">
+                                    Select a package
+                                </option>
+
+                                <option value="20">20 Records</option>
+
+                                <option value="50">50 Records</option>
+
+                                <option value="100">100 Records</option>
+
+                                <option value="500">500 Records</option>
+
+                            </select>
+
+
+                            <label for="package-expiry">
+                                Package Expiration Period:
+                            </label>
+
+                            <select id="package-expiry"
+                                    name="package-expiry"
+                                    required>
+
+                                <option value="">
+                                    Select expiration period
+                                </option>
+
+                                <option value="daily">Daily</option>
+
+                                <option value="weekly">Weekly</option>
+
+                                <option value="monthly">Monthly</option>
+
+                            </select>
+
+                            <button type="submit">
+                                Continue to Payment
+                            </button>
+
+                        </fieldset>
+
+                    </form>
+
+                </article>
+
+
+                <!-- Song Leasing -->
+
+                <article>
+
+                    <h3>Song and Playlist Leasing</h3>
+
+                    <p>
+                        Temporarily access individual songs
+                        or complete playlists through leasing.
+                    </p>
+
+                    <form action="#payment-history" method="get">
+
+                        <fieldset>
+
+                            <legend>Choose Your Leasing Option</legend>
+
+
+                            <label for="lease-type">
+                                What Would You Like to Lease?
+                            </label>
+
+                            <select id="lease-type"
+                                    name="lease-type"
+                                    required>
+
+                                <option value="">
+                                    Select leasing type
+                                </option>
+
+                                <option value="song">
+                                    Individual Song
+                                </option>
+
+                                <option value="playlist">
+                                    Complete Playlist
+                                </option>
+
+                            </select>
+
+
+                            <label for="lease-duration">
+                                Leasing Duration:
+                            </label>
+
+                            <select id="lease-duration"
+                                    name="lease-duration"
+                                    required>
+
+                                <option value="">
+                                    Select duration
+                                </option>
+
+                                <option value="daily">Daily</option>
+
+                                <option value="weekly">Weekly</option>
+
+                                <option value="monthly">Monthly</option>
+
+                            </select>
+
+
+                            <label for="lease-music">
+                                Song or Playlist Name:
+                            </label>
+
+                            <input type="text"
+                                   id="lease-music"
+                                   name="lease-music"
+                                   placeholder="Enter song or playlist name"
+                                   required>
+
+                            <button type="submit">
+                                Continue to Payment
+                            </button>
+
+                        </fieldset>
+
+                    </form>
+
+                </article>
+
+
+                <!-- Basic Subscription -->
+
+                <article>
+
+                    <h3>Basic Subscription</h3>
+
+                    <p>
+                        Enjoy unlimited music streaming while
+                        your subscription remains active.
+                    </p>
+
+                    <ul>
+                        <li>Unlimited music streaming.</li>
+                        <li>No music downloads.</li>
+                        <li>Choose your subscription duration.</li>
+                        <li>Unsubscribe at any time.</li>
+                    </ul>
+
+                    <form action="#payment-history" method="get">
+
+                        <fieldset>
+
+                            <legend>Basic Subscription Duration</legend>
+
+                            <label for="basic-duration">
+                                Select Duration:
+                            </label>
+
+                            <select id="basic-duration"
+                                    name="basic-duration"
+                                    required>
+
+                                <option value="">
+                                    Select duration
+                                </option>
+
+                                <option value="daily">Daily</option>
+
+                                <option value="weekly">Weekly</option>
+
+                                <option value="monthly">Monthly</option>
+
+                            </select>
+
+                            <button type="submit">
+                                Subscribe to Basic
+                            </button>
+
+                        </fieldset>
+
+                    </form>
+
+                </article>
+
+
+                <!-- Premium Subscription -->
+
+                <article>
+
+                    <h3>Premium Subscription</h3>
+
+                    <p>
+                        Enjoy an enhanced music experience
+                        with additional listening features.
+                    </p>
+
+                    <ul>
+                        <li>Unlimited music streaming while active.</li>
+                        <li>Create and manage playlists.</li>
+                        <li>Download available music.</li>
+                        <li>Share songs and playlists.</li>
+                        <li>Offline listening.</li>
+                        <li>Choose your subscription duration.</li>
+                        <li>Unsubscribe at any time.</li>
+                    </ul>
+
+                    <form action="#payment-history" method="get">
+
+                        <fieldset>
+
+                            <legend>Premium Subscription Duration</legend>
+
+                            <label for="premium-duration">
+                                Select Duration:
+                            </label>
+
+                            <select id="premium-duration"
+                                    name="premium-duration"
+                                    required>
+
+                                <option value="">
+                                    Select duration
+                                </option>
+
+                                <option value="daily">Daily</option>
+
+                                <option value="weekly">Weekly</option>
+
+                                <option value="monthly">Monthly</option>
+
+                            </select>
+
+                            <button type="submit">
+                                Subscribe to Premium
+                            </button>
+
+                        </fieldset>
+
+                    </form>
+
+                </article>
+
+            </section>
+
+
+            <!-- Subscription Management -->
+
+            <section id="manage-subscription">
+
+                <h2>Manage Your Subscription</h2>
+
+                <p>
+                    Manage your current subscription and
+                    review your available account options.
+                </p>
+
+                <button type="button">
+                    Change My Plan
+                </button>
+
+                <button type="button">
+                    Unsubscribe
+                </button>
+
+                <p>
+                    <small>
+                        Subscription management actions will be
+                        implemented using JavaScript. Actual
+                        subscription activation requires payment
+                        verification and approval.
+                    </small>
+                </p>
+
+            </section>
+
+        </section>
+
+
+        <!-- ==================== PAYMENT HISTORY ==================== -->
+
+        <section id="payment-history">
+
             <h2>Payment History</h2>
 
+            <p>
+                Review your previous payments and their
+                verification status.
+            </p>
+
             <table>
-                <caption>Your recent Spot Play payments</caption>
+
+                <caption>
+                    Sample Spot Play payment history
+                </caption>
 
                 <thead>
-                     <tr>
-                         <th scope="col">Date</th>
-                         <th scope="col">Payment Method</th>
-                         <th scope="col">Description</th>
-                         <th scope="col">Amount (ETB)</th>
+
+                    <tr>
+
+                        <th scope="col">Transaction ID</th>
+
+                        <th scope="col">Date</th>
+
+                        <th scope="col">Service</th>
+
+                        <th scope="col">Amount</th>
+
+                        <th scope="col">Payment Method</th>
+
                         <th scope="col">Status</th>
-                      </tr>
+
+                    </tr>
+
                 </thead>
 
-           <tbody>
-              <tr>
-                <td><time datetime="2026-10-05">October 5, 2026</time></td>
-                <td>Telebirr</td>
-                <td>Song Package</td>
-                <td>50</td>
-                <td><strong>Approved</strong></td>
-            </tr>
+                <tbody>
 
-               <tr>
-                   <td><time datetime="2026-10-18">October 18, 2026</time></td>
-                   <td>CBE Birr</td>
-                   <td>Song Lease</td>
-                   <td>30</td>
-                   <td><strong>Approved</strong></td>
-                </tr>
+                    <tr>
 
-                <tr>
-                    <td><time datetime="2026-11-02">November 2, 2026</time></td>
-                    <td>Telebirr</td>
-                    <td>Song Package</td>
-                    <td>50</td>
-                    <td><strong>Pending</strong></td>
-                 </tr>
-              </tbody>
+                        <td>SP-TXN-001</td>
 
-               <tfoot>
-                  <tr>
-                     <th colspan="3" scope="row">Total Amount</th>
-                     <td>130 ETB</td>
-                     <td>2 Approved, 1 Pending</td>
-                   </tr>
-               </tfoot>
-           </table>
-      </section>
-    
-        
-        <section>
-            <h2>Help and Frequently Asked Questions</h2>
+                        <td>
+                            <time datetime="2026-10-10">
+                                Oct 10, 2026
+                            </time>
+                        </td>
+
+                        <td>20 Music Records</td>
+
+                        <td>50 ETB</td>
+
+                        <td>Telebirr</td>
+
+                        <td>Approved</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>SP-TXN-002</td>
+
+                        <td>
+                            <time datetime="2026-11-05">
+                                Nov 5, 2026
+                            </time>
+                        </td>
+
+                        <td>Basic Subscription</td>
+
+                        <td>80 ETB</td>
+
+                        <td>CBE Birr</td>
+
+                        <td>Approved</td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>SP-TXN-003</td>
+
+                        <td>
+                            <time datetime="2026-11-20">
+                                Nov 20, 2026
+                            </time>
+                        </td>
+
+                        <td>Song Lease</td>
+
+                        <td>0 ETB</td>
+
+                        <td>Telebirr</td>
+
+                        <td>Pending</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+
+            <h3>Payment Status Information</h3>
+
+            <ul>
+
+                <li>
+                    <strong>Pending:</strong>
+                    Payment has been submitted and is awaiting
+                    staff verification.
+                </li>
+
+                <li>
+                    <strong>Approved:</strong>
+                    Payment has been verified and the purchased
+                    service can be activated.
+                </li>
+
+                <li>
+                    <strong>Rejected:</strong>
+                    Payment was not approved after verification.
+                </li>
+
+            </ul>
+
+            <p>
+                <small>
+                    The transactions shown above are sample
+                    demonstration data, not actual payment records.
+                </small>
+            </p>
+
+        </section>
+
+
+        <!-- ==================== PROFILE HELP ==================== -->
+
+        <section id="profile-help">
+
+            <h2>Account Help</h2>
+
 
             <details>
-                <summary>How can I change my profile information?</summary>
-                <p>Go to the Edit Profile section, update your information, and select Save Changes.</p>
+
+                <summary>How can I update my personal information?</summary>
+
+                <p>
+                    Visit the Edit Personal Information section,
+                    update your details, and save your changes.
+                </p>
+
             </details>
 
-            <details>
-                <summary>How many songs can I listen to with the Free Plan?</summary>
-                <p>The Free Plan allows you to listen to 30 songs per month.</p>
-            </details>
 
             <details>
-                <summary>How can I upgrade my subscription?</summary>
-                <p>Select your preferred plan from the Subscription section and choose Upgrade Plan.</p>
+
+                <summary>How can I upgrade my listening plan?</summary>
+
+                <p>
+                    Visit the Explore Available Plans section
+                    and select your preferred package or subscription.
+                </p>
+
             </details>
+
+
+            <details>
+
+                <summary>Can I cancel my subscription?</summary>
+
+                <p>
+                    Yes. You can unsubscribe at any time.
+                    The subscription management section provides
+                    the relevant account options.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>How do I know if my payment was approved?</summary>
+
+                <p>
+                    Check your Payment History section to view
+                    the status of your submitted payment.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Where can I change my preferences?</summary>
+
+                <p>
+                    Visit the Settings page to manage your
+                    notifications, appearance, playback,
+                    privacy, and other preferences.
+                </p>
+
+                <a href="setting.html">Go to Settings</a>
+
+            </details>
+
+
+            <details>
+
+                <summary>Can I use Spot Play without a subscription?</summary>
+
+                <p>
+                    Yes. You can use the Free Plan, which provides
+                    30 music records every month.
+                </p>
+
+            </details>
+
+        </section>
+
+
+        <!-- ==================== PROFILE CALL TO ACTION ==================== -->
+
+        <section id="profile-action">
+
+            <h2>Continue Enjoying Your Music</h2>
+
+            <p>
+                Explore your music collection and discover
+                more songs with Spot Play.
+            </p>
+
+            <a href="library.html">Open My Library</a>
+
+            <a href="home.html#music">Discover Music</a>
 
         </section>
 
     </main>
-    
+
+
+    <!-- ==================== FOOTER ==================== -->
+
     <footer>
-        <p><strong>Spot Play - Music Made Simple</strong></p>
+
+        <hr>
+
+        <h2>Spot Play - Music Made Simple</h2>
+
+        <p>
+            Discover music, enjoy your favorites, and support
+            Ethiopian artists.
+        </p>
 
         <p>Developed by Group 5, Section A</p>
-        <p>Addis Ababa Science and Technology University (AASTU)</p>
+
+        <p>
+            Addis Ababa Science and Technology University (AASTU)
+        </p>
+
+        <nav aria-label="Footer navigation">
+
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="setting.html">Settings</a></li>
+            </ul>
+
+        </nav>
 
         <p>
             <small>
-                &copy; <time datetime="2026">2026</time> Spot Play.
-                All rights reserved.
+                &copy; <time datetime="2026">2026</time>
+                Spot Play. All rights reserved.
             </small>
         </p>
 
-        <p>
-            <a href="home.html">Home</a> |
-            <a href="library.html">Library</a> |
-            <a href="profile.html">My Profile</a>
-        </p>
     </footer>
 
 </body>
 </html>
-
