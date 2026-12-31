@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,9 +8,10 @@
 
     <title>Settings | Spot Play</title>
 
-    <meta name="description" content="Customize your Spot Play listening experience, notifications, privacy, playback, appearance, and payment preferences.">
+    <meta name="description"
+          content="Customize your Spot Play account preferences, notifications, playback, privacy, and accessibility settings.">
 
-    <link rel="icon" href="pics/favicon.png" type="image/png">
+    <link rel="icon" href="Pics/favicon.png" type="image/png">
 </head>
 
 <body>
@@ -17,349 +19,388 @@
     <!-- ==================== HEADER ==================== -->
 
     <header>
+
         <h1>Spot Play</h1>
 
-        <nav>
+        <p>Music Made Simple</p>
+
+        <nav aria-label="Main navigation">
+
             <ul>
                 <li><a href="home.html">Home</a></li>
                 <li><a href="library.html">Library</a></li>
                 <li><a href="profile.html">Profile</a></li>
                 <li><a href="setting.html" aria-current="page">Settings</a></li>
             </ul>
+
         </nav>
+
+        <form action="#settings-content" method="get" role="search">
+
+            <label for="settings-search">Search Spot Play:</label>
+
+            <input type="search"
+                   id="settings-search"
+                   name="search"
+                   placeholder="Search songs, artists, or playlists">
+
+            <button type="submit">Search</button>
+
+        </form>
+
     </header>
 
 
     <!-- ==================== MAIN CONTENT ==================== -->
 
-    <main>
+    <main id="settings-content">
 
         <h1>Settings</h1>
 
         <p>
-            Customize your Spot Play experience by managing your
-            account preferences, listening experience, notifications,
-            privacy, and payment options.
+            Customize your Spot Play experience by managing
+            your account preferences, notifications, playback,
+            privacy, and other settings.
         </p>
 
 
-        <!-- ==================== 1. ACCOUNT PREFERENCES ==================== -->
+        <!-- ==================== SETTINGS NAVIGATION ==================== -->
 
-        <section>
-            <h2>Account Preferences</h2>
+        <nav aria-label="Settings sections">
 
-            <p>Manage your general Spot Play account preferences.</p>
+            <h2>Settings Menu</h2>
 
-            <form action="#" method="post">
+            <ul>
+
+                <li><a href="#account-preferences">Account Preferences</a></li>
+
+                <li><a href="#notifications">Notifications</a></li>
+
+                <li><a href="#appearance">Appearance</a></li>
+
+                <li><a href="#playback">Playback</a></li>
+
+                <li><a href="#privacy">Privacy</a></li>
+
+                <li><a href="#downloads">Downloads</a></li>
+
+                <li><a href="#accessibility">Accessibility</a></li>
+
+                <li><a href="#payment-preferences">Payment Preferences</a></li>
+
+                <li><a href="#settings-help">Help and Support</a></li>
+
+            </ul>
+
+        </nav>
+
+
+        <!-- ==================== SETTINGS FORM ==================== -->
+
+        <form id="settings-form" action="#" method="get">
+
+
+            <!-- ==================== ACCOUNT PREFERENCES ==================== -->
+
+            <section id="account-preferences">
+
+                <h2>Account Preferences</h2>
+
+                <p>
+                    Customize your regional and language preferences
+                    for a more comfortable experience.
+                </p>
 
                 <fieldset>
-                    <legend>General Preferences</legend>
+
+                    <legend>Regional Preferences</legend>
+
 
                     <label for="language">Preferred Language:</label>
 
                     <select id="language" name="language">
-                        <option value="en" selected>English</option>
-                        <option value="am">Amharic</option>
+
+                        <option value="english" selected>English</option>
+
+                        <option value="amharic">Amharic</option>
+
                     </select>
 
-                    <br><br>
 
-                    <label for="region">Country / Region:</label>
+                    <label for="country">Country or Region:</label>
 
-                    <select id="region" name="region">
+                    <select id="country" name="country">
+
                         <option value="ethiopia" selected>Ethiopia</option>
+
                         <option value="other">Other</option>
+
                     </select>
 
-                    <br><br>
 
                     <label for="timezone">Time Zone:</label>
 
                     <select id="timezone" name="timezone">
-                        <option value="east-africa" selected>
+
+                        <option value="Africa/Addis_Ababa" selected>
                             East Africa Time (UTC+3)
                         </option>
-                        <option value="utc">Coordinated Universal Time (UTC)</option>
+
+                        <option value="UTC">
+                            Coordinated Universal Time (UTC)
+                        </option>
+
                     </select>
 
                 </fieldset>
 
-            </form>
-        </section>
+            </section>
 
 
-        <!-- ==================== 2. NOTIFICATION SETTINGS ==================== -->
+            <!-- ==================== NOTIFICATIONS ==================== -->
 
-        <section>
-            <h2>Notification Settings</h2>
+            <section id="notifications">
 
-            <p>
-                Choose which notifications you want to receive
-                from Spot Play.
-            </p>
+                <h2>Notification Settings</h2>
 
-            <form action="#" method="post">
+                <p>
+                    Choose which Spot Play notifications you would
+                    like to receive.
+                </p>
 
                 <fieldset>
-                    <legend>Email Notifications</legend>
 
-                    <input type="checkbox"
-                           id="email-notifications"
-                           name="notifications"
-                           value="email"
-                           checked>
+                    <legend>Notification Preferences</legend>
+
 
                     <label for="email-notifications">
-                        Receive email notifications
+
+                        <input type="checkbox"
+                               id="email-notifications"
+                               name="email-notifications"
+                               checked>
+
+                        Email Notifications
+
                     </label>
 
-                    <br><br>
 
-                    <input type="checkbox"
-                           id="playlist-updates"
-                           name="notifications"
-                           value="playlist-updates"
-                           checked>
+                    <label for="playlist-notifications">
 
-                    <label for="playlist-updates">
-                        Receive playlist updates
+                        <input type="checkbox"
+                               id="playlist-notifications"
+                               name="playlist-notifications"
+                               checked>
+
+                        Playlist Updates
+
                     </label>
 
-                    <br><br>
 
-                    <input type="checkbox"
-                           id="new-music"
-                           name="notifications"
-                           value="new-music"
-                           checked>
+                    <label for="new-music-notifications">
 
-                    <label for="new-music">
-                        Receive notifications about new music and releases
+                        <input type="checkbox"
+                               id="new-music-notifications"
+                               name="new-music-notifications"
+                               checked>
+
+                        New Music and Artist Updates
+
                     </label>
+
+
+                    <label for="promotion-notifications">
+
+                        <input type="checkbox"
+                               id="promotion-notifications"
+                               name="promotion-notifications">
+
+                        Special Offers and Promotions
+
+                    </label>
+
+
+                    <label for="subscription-notifications">
+
+                        <input type="checkbox"
+                               id="subscription-notifications"
+                               name="subscription-notifications"
+                               checked>
+
+                        Subscription and Lease Reminders
+
+                    </label>
+
+
+                    <label for="payment-notifications">
+
+                        <input type="checkbox"
+                               id="payment-notifications"
+                               name="payment-notifications"
+                               checked>
+
+                        Payment Status Updates
+
+                    </label>
+
+
+                    <label for="notification-method">
+                        Notification Delivery Method:
+                    </label>
+
+                    <select id="notification-method"
+                            name="notification-method">
+
+                        <option value="in-app">In-App Notifications</option>
+
+                        <option value="email">Email</option>
+
+                        <option value="both" selected>
+                            Both Email and In-App
+                        </option>
+
+                    </select>
 
                 </fieldset>
 
+            </section>
+
+
+            <!-- ==================== APPEARANCE ==================== -->
+
+            <section id="appearance">
+
+                <h2>Appearance Settings</h2>
+
+                <p>
+                    Customize the visual appearance of Spot Play
+                    according to your preferences.
+                </p>
 
                 <fieldset>
-                    <legend>Promotional Notifications</legend>
 
-                    <input type="checkbox"
-                           id="promotions"
-                           name="notifications"
-                           value="promotions">
-
-                    <label for="promotions">
-                        Receive promotional messages and special offers
-                    </label>
-
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="subscription-reminders"
-                           name="notifications"
-                           value="subscription-reminders"
-                           checked>
-
-                    <label for="subscription-reminders">
-                        Receive subscription renewal reminders
-                    </label>
-
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="lease-reminders"
-                           name="notifications"
-                           value="lease-reminders"
-                           checked>
-
-                    <label for="lease-reminders">
-                        Receive song and playlist lease expiration reminders
-                    </label>
-
-                </fieldset>
-
-
-                <fieldset>
-                    <legend>Notification Method</legend>
-
-                    <p>How would you prefer to receive notifications?</p>
-
-                    <input type="radio"
-                           id="email-method"
-                           name="notification-method"
-                           value="email"
-                           checked>
-
-                    <label for="email-method">Email</label>
-
-                    <br><br>
-
-                    <input type="radio"
-                           id="in-app-method"
-                           name="notification-method"
-                           value="in-app">
-
-                    <label for="in-app-method">In-App Notifications</label>
-
-                    <br><br>
-
-                    <input type="radio"
-                           id="both-method"
-                           name="notification-method"
-                           value="both">
-
-                    <label for="both-method">Both</label>
-
-                </fieldset>
-
-            </form>
-        </section>
-
-
-        <!-- ==================== 3. APPEARANCE SETTINGS ==================== -->
-
-        <section>
-            <h2>Appearance Settings</h2>
-
-            <p>
-                Customize the visual appearance of your Spot Play
-                interface.
-            </p>
-
-            <form action="#" method="post">
-
-                <fieldset>
-                    <legend>Theme Preferences</legend>
-
-                    <p>Choose your preferred website theme:</p>
-
-                    <input type="radio"
-                           id="light-theme"
-                           name="theme"
-                           value="light"
-                           checked>
-
-                    <label for="light-theme">Light Theme</label>
-
-                    <br><br>
-
-                    <input type="radio"
-                           id="dark-theme"
-                           name="theme"
-                           value="dark">
-
-                    <label for="dark-theme">Dark Theme</label>
-
-                    <br><br>
-
-                    <input type="radio"
-                           id="system-theme"
-                           name="theme"
-                           value="system">
-
-                    <label for="system-theme">
-                        Use Device Settings
-                    </label>
-
-                </fieldset>
-
-
-                <fieldset>
                     <legend>Display Preferences</legend>
 
-                    <label for="font-size">Text Size:</label>
 
-                    <select id="font-size" name="font-size">
-                        <option value="small">Small</option>
-                        <option value="medium" selected>Medium</option>
-                        <option value="large">Large</option>
+                    <label for="theme">Choose Theme:</label>
+
+                    <select id="theme" name="theme">
+
+                        <option value="dark" selected>Dark Mode</option>
+
+                        <option value="light">Light Mode</option>
+
+                        <option value="system">Use System Default</option>
+
                     </select>
 
-                    <br><br>
 
-                    <label for="display-language">
-                        Interface Display:
+                    <label for="text-size">Text Size:</label>
+
+                    <select id="text-size" name="text-size">
+
+                        <option value="small">Small</option>
+
+                        <option value="medium" selected>Medium</option>
+
+                        <option value="large">Large</option>
+
+                    </select>
+
+
+                    <label for="compact-mode">
+
+                        <input type="checkbox"
+                               id="compact-mode"
+                               name="compact-mode">
+
+                        Enable Compact Display
+
                     </label>
 
-                    <select id="display-language" name="display-language">
-                        <option value="standard" selected>Standard</option>
-                        <option value="compact">Compact</option>
-                    </select>
+
+                    <label for="animations">
+
+                        <input type="checkbox"
+                               id="animations"
+                               name="animations"
+                               checked>
+
+                        Enable Interface Animations
+
+                    </label>
 
                 </fieldset>
 
-            </form>
-        </section>
+            </section>
 
 
-        <!-- ==================== 4. PLAYBACK SETTINGS ==================== -->
+            <!-- ==================== PLAYBACK ==================== -->
 
-        <section>
-            <h2>Playback Settings</h2>
+            <section id="playback">
 
-            <p>
-                Control how music plays and how Spot Play handles
-                your listening experience.
-            </p>
+                <h2>Playback Settings</h2>
 
-            <form action="#" method="post">
+                <p>
+                    Customize how music plays when you listen
+                    to songs on Spot Play.
+                </p>
 
                 <fieldset>
-                    <legend>Music Playback</legend>
 
-                    <input type="checkbox"
-                           id="autoplay"
-                           name="playback"
-                           value="autoplay"
-                           checked>
+                    <legend>Music Playback Preferences</legend>
+
 
                     <label for="autoplay">
-                        Automatically play the next song
+
+                        <input type="checkbox"
+                               id="autoplay"
+                               name="autoplay"
+                               checked>
+
+                        Enable Autoplay
+
                     </label>
 
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="shuffle"
-                           name="playback"
-                           value="shuffle">
 
                     <label for="shuffle">
-                        Enable shuffle playback by default
+
+                        <input type="checkbox"
+                               id="shuffle"
+                               name="shuffle">
+
+                        Enable Shuffle Playback
+
                     </label>
 
-                    <br><br>
 
-                    <input type="checkbox"
-                           id="repeat"
-                           name="playback"
-                           value="repeat">
+                    <label for="repeat">Repeat Mode:</label>
 
-                    <label for="repeat">
-                        Enable repeat playback by default
-                    </label>
+                    <select id="repeat" name="repeat">
 
-                </fieldset>
+                        <option value="off" selected>Off</option>
 
+                        <option value="song">Repeat Current Song</option>
 
-                <fieldset>
-                    <legend>Audio Quality</legend>
+                        <option value="playlist">Repeat Playlist</option>
 
-                    <label for="audio-quality">
-                        Preferred Streaming Quality:
-                    </label>
-
-                    <select id="audio-quality" name="audio-quality">
-                        <option value="low">Low Quality</option>
-                        <option value="normal" selected>Normal Quality</option>
-                        <option value="high">High Quality</option>
                     </select>
 
-                    <br><br>
 
-                    <label for="volume">
-                        Default Playback Volume:
-                    </label>
+                    <label for="audio-quality">Audio Quality:</label>
+
+                    <select id="audio-quality" name="audio-quality">
+
+                        <option value="low">Low Quality</option>
+
+                        <option value="normal" selected>Normal Quality</option>
+
+                        <option value="high">High Quality</option>
+
+                    </select>
+
+
+                    <label for="volume">Default Volume:</label>
 
                     <input type="range"
                            id="volume"
@@ -368,276 +409,270 @@
                            max="100"
                            value="70">
 
-                    <output id="volume-output" for="volume">
-                        70%
-                    </output>
-
-                </fieldset>
+                    <output for="volume">70%</output>
 
 
-                <fieldset>
-                    <legend>Additional Playback Preferences</legend>
+                    <label for="remember-position">
 
-                    <input type="checkbox"
-                           id="remember-playback"
-                           name="playback"
-                           value="remember-playback"
-                           checked>
+                        <input type="checkbox"
+                               id="remember-position"
+                               name="remember-position"
+                               checked>
 
-                    <label for="remember-playback">
-                        Remember my last playback position
+                        Remember Last Playback Position
+
                     </label>
 
-                    <br><br>
 
-                    <input type="checkbox"
-                           id="gapless-playback"
-                           name="playback"
-                           value="gapless-playback">
+                    <label for="gapless">
 
-                    <label for="gapless-playback">
-                        Enable gapless playback
+                        <input type="checkbox"
+                               id="gapless"
+                               name="gapless">
+
+                        Enable Gapless Playback
+
                     </label>
 
                 </fieldset>
 
-            </form>
-        </section>
+            </section>
 
 
-        <!-- ==================== 5. PRIVACY SETTINGS ==================== -->
+            <!-- ==================== PRIVACY ==================== -->
 
-        <section>
-            <h2>Privacy Settings</h2>
+            <section id="privacy">
 
-            <p>
-                Control how your listening activity and profile
-                information are shared.
-            </p>
+                <h2>Privacy and Activity Settings</h2>
 
-            <form action="#" method="post">
+                <p>
+                    Control how your listening activity and
+                    profile information are displayed.
+                </p>
 
                 <fieldset>
-                    <legend>Listening Activity</legend>
 
-                    <input type="checkbox"
-                           id="listening-history"
-                           name="privacy"
-                           value="listening-history"
-                           checked>
+                    <legend>Privacy Preferences</legend>
+
 
                     <label for="listening-history">
-                        Save my listening history
+
+                        <input type="checkbox"
+                               id="listening-history"
+                               name="listening-history"
+                               checked>
+
+                        Save Listening History
+
                     </label>
 
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="share-activity"
-                           name="privacy"
-                           value="share-activity">
 
                     <label for="share-activity">
-                        Allow friends to see my listening activity
+
+                        <input type="checkbox"
+                               id="share-activity"
+                               name="share-activity">
+
+                        Share My Listening Activity
+
                     </label>
 
-                    <br><br>
 
-                    <input type="checkbox"
-                           id="personalized-recommendations"
-                           name="privacy"
-                           value="recommendations"
-                           checked>
+                    <label for="recommendations">
 
-                    <label for="personalized-recommendations">
-                        Allow personalized music recommendations
+                        <input type="checkbox"
+                               id="recommendations"
+                               name="recommendations"
+                               checked>
+
+                        Allow Personalized Music Recommendations
+
                     </label>
+
+
+                    <label for="profile-visibility">
+                        Profile Visibility:
+                    </label>
+
+                    <select id="profile-visibility"
+                            name="profile-visibility">
+
+                        <option value="private" selected>Private</option>
+
+                        <option value="public">Public</option>
+
+                    </select>
 
                 </fieldset>
 
+            </section>
+
+
+            <!-- ==================== DOWNLOADS ==================== -->
+
+            <section id="downloads">
+
+                <h2>Download Settings</h2>
+
+                <p>
+                    Manage your music download preferences.
+                    Downloading and offline listening are
+                    Premium subscription features.
+                </p>
 
                 <fieldset>
-                    <legend>Profile Visibility</legend>
 
-                    <p>Choose who can view your profile:</p>
-
-                    <input type="radio"
-                           id="public-profile"
-                           name="profile-visibility"
-                           value="public">
-
-                    <label for="public-profile">Public</label>
-
-                    <br><br>
-
-                    <input type="radio"
-                           id="private-profile"
-                           name="profile-visibility"
-                           value="private"
-                           checked>
-
-                    <label for="private-profile">Private</label>
-
-                </fieldset>
-
-            </form>
-        </section>
-
-
-        <!-- ==================== 6. DOWNLOAD SETTINGS ==================== -->
-
-        <section>
-            <h2>Download Settings</h2>
-
-            <p>
-                Manage your music download preferences and storage
-                options.
-            </p>
-
-            <form action="#" method="post">
-
-                <fieldset>
                     <legend>Download Preferences</legend>
 
+
                     <label for="download-quality">
-                        Preferred Download Quality:
+                        Download Audio Quality:
                     </label>
 
-                    <select id="download-quality" name="download-quality">
-                        <option value="low">Low Quality</option>
+                    <select id="download-quality"
+                            name="download-quality">
+
                         <option value="normal" selected>Normal Quality</option>
+
                         <option value="high">High Quality</option>
+
                     </select>
 
-                    <br><br>
 
-                    <input type="checkbox"
-                           id="wifi-download"
-                           name="download"
-                           value="wifi-only"
-                           checked>
+                    <label for="wifi-downloads">
 
-                    <label for="wifi-download">
-                        Download music using Wi-Fi only
+                        <input type="checkbox"
+                               id="wifi-downloads"
+                               name="wifi-downloads"
+                               checked>
+
+                        Download Only Over Wi-Fi
+
                     </label>
 
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="download-notifications"
-                           name="download"
-                           value="download-notifications"
-                           checked>
 
                     <label for="download-notifications">
-                        Notify me when downloads are completed
+
+                        <input type="checkbox"
+                               id="download-notifications"
+                               name="download-notifications"
+                               checked>
+
+                        Notify Me When Downloads Are Completed
+
                     </label>
 
-                </fieldset>
-
-
-                <fieldset>
-                    <legend>Storage Preferences</legend>
-
-                    <label for="storage-location">
-                        Preferred Storage Location:
-                    </label>
-
-                    <select id="storage-location" name="storage-location">
-                        <option value="device" selected>Device Storage</option>
-                        <option value="external">External Storage</option>
-                    </select>
-
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="auto-remove"
-                           name="storage"
-                           value="auto-remove">
 
                     <label for="auto-remove">
-                        Automatically remove expired leased downloads
+
+                        <input type="checkbox"
+                               id="auto-remove"
+                               name="auto-remove">
+
+                        Automatically Remove Expired Leased Downloads
+
                     </label>
 
                 </fieldset>
 
-            </form>
-        </section>
+                <p>
+                    <small>
+                        These preferences do not provide download
+                        access by themselves. Your subscription
+                        must include the download feature.
+                    </small>
+                </p>
+
+            </section>
 
 
-        <!-- ==================== 7. ACCESSIBILITY SETTINGS ==================== -->
+            <!-- ==================== ACCESSIBILITY ==================== -->
 
-        <section>
-            <h2>Accessibility Settings</h2>
+            <section id="accessibility">
 
-            <p>
-                Adjust the interface to make Spot Play more comfortable
-                and accessible to use.
-            </p>
+                <h2>Accessibility Settings</h2>
 
-            <form action="#" method="post">
+                <p>
+                    Customize the interface to make Spot Play
+                    easier and more comfortable to use.
+                </p>
 
                 <fieldset>
+
                     <legend>Accessibility Preferences</legend>
 
-                    <input type="checkbox"
-                           id="reduced-motion"
-                           name="accessibility"
-                           value="reduced-motion">
 
                     <label for="reduced-motion">
-                        Reduce animations and visual motion
+
+                        <input type="checkbox"
+                               id="reduced-motion"
+                               name="reduced-motion">
+
+                        Reduce Interface Motion
+
                     </label>
 
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="high-contrast"
-                           name="accessibility"
-                           value="high-contrast">
 
                     <label for="high-contrast">
-                        Enable high contrast display
+
+                        <input type="checkbox"
+                               id="high-contrast"
+                               name="high-contrast">
+
+                        Enable High Contrast
+
                     </label>
 
-                    <br><br>
-
-                    <input type="checkbox"
-                           id="keyboard-navigation"
-                           name="accessibility"
-                           value="keyboard-navigation"
-                           checked>
 
                     <label for="keyboard-navigation">
-                        Support keyboard navigation
+
+                        <input type="checkbox"
+                               id="keyboard-navigation"
+                               name="keyboard-navigation"
+                               checked>
+
+                        Support Keyboard Navigation
+
+                    </label>
+
+
+                    <label for="screen-reader">
+
+                        <input type="checkbox"
+                               id="screen-reader"
+                               name="screen-reader">
+
+                        Enable Additional Screen Reader Support
+
                     </label>
 
                 </fieldset>
 
-            </form>
-        </section>
+            </section>
 
 
-        <!-- ==================== 8. PAYMENT SETTINGS ==================== -->
+            <!-- ==================== PAYMENT PREFERENCES ==================== -->
 
-        <section>
-            <h2>Payment Settings</h2>
+            <section id="payment-preferences">
 
-            <p>
-                Manage your preferred payment method for purchasing
-                music packages, leasing songs, and subscribing to plans.
-            </p>
+                <h2>Payment Preferences</h2>
 
-            <form action="#" method="post">
+                <p>
+                    Choose your preferred payment method for
+                    future Spot Play purchases.
+                </p>
 
                 <fieldset>
+
                     <legend>Preferred Payment Method</legend>
 
+
                     <label for="payment-method">
-                        Select your preferred payment method:
+                        Select Payment Method:
                     </label>
 
-                    <select id="payment-method" name="payment-method">
+                    <select id="payment-method"
+                            name="payment-method">
 
                         <option value="telebirr" selected>
                             Telebirr
@@ -647,174 +682,193 @@
                             CBE Birr
                         </option>
 
-                        <option value="bank-transfer">
-                            Bank Transfer
+                        <option value="cbe-mobile">
+                            CBE Mobile Banking
                         </option>
 
                     </select>
 
-                    <br><br>
 
-                    <p>
-                        Note: Payments are made in Ethiopian Birr (ETB)
-                        and are subject to payment verification and
-                        approval by Spot Play payment staff.
-                    </p>
+                    <label for="payment-reminders">
 
-                </fieldset>
+                        <input type="checkbox"
+                               id="payment-reminders"
+                               name="payment-reminders"
+                               checked>
 
+                        Receive Payment Reminders
 
-                <fieldset>
-                    <legend>Payment Notifications</legend>
-
-                    <input type="checkbox"
-                           id="payment-confirmation"
-                           name="payment-notifications"
-                           value="confirmation"
-                           checked>
-
-                    <label for="payment-confirmation">
-                        Notify me when my payment is approved
                     </label>
 
-                    <br><br>
 
-                    <input type="checkbox"
-                           id="payment-pending"
-                           name="payment-notifications"
-                           value="pending"
-                           checked>
+                    <label for="payment-status-alerts">
 
-                    <label for="payment-pending">
-                        Notify me when my payment is pending
-                    </label>
+                        <input type="checkbox"
+                               id="payment-status-alerts"
+                               name="payment-status-alerts"
+                               checked>
 
-                    <br><br>
+                        Receive Payment Approval and Rejection Updates
 
-                    <input type="checkbox"
-                           id="payment-rejected"
-                           name="payment-notifications"
-                           value="rejected"
-                           checked>
-
-                    <label for="payment-rejected">
-                        Notify me if my payment is rejected
                     </label>
 
                 </fieldset>
 
-            </form>
-        </section>
-
-
-        <!-- ==================== 9. HELP AND FAQ ==================== -->
-
-        <section>
-            <h2>Help and Frequently Asked Questions</h2>
-
-            <p>
-                Find answers to common questions about your Spot Play
-                settings and preferences.
-            </p>
-
-            <details>
-                <summary>How can I change my preferred theme?</summary>
-
                 <p>
-                    Go to Appearance Settings and choose your preferred
-                    theme, such as Light Theme, Dark Theme, or Device
-                    Settings.
-                </p>
-            </details>
-
-
-            <details>
-                <summary>How can I manage my notifications?</summary>
-
-                <p>
-                    Open Notification Settings and select or deselect
-                    the notification options according to your
-                    preferences.
-                </p>
-            </details>
-
-
-            <details>
-                <summary>Can I change my preferred audio quality?</summary>
-
-                <p>
-                    Yes. Go to Playback Settings and select your
-                    preferred streaming quality.
-                </p>
-            </details>
-
-
-            <details>
-                <summary>Which payment methods are supported?</summary>
-
-                <p>
-                    Spot Play supports payment options such as
-                    Telebirr, CBE Birr, and Bank Transfer.
+                    <small>
+                        All payments are made in Ethiopian Birr (ETB).
+                        Submitted payments must be reviewed by payment
+                        staff before the purchased service is activated.
+                    </small>
                 </p>
 
-                <p>
-                    All payments are made in Ethiopian Birr (ETB)
-                    and require verification and approval by
-                    payment staff.
-                </p>
-            </details>
+                <a href="profile.html#payment-history">
+                    View Payment History
+                </a>
+
+            </section>
 
 
-            <details>
-                <summary>Can I make my listening activity private?</summary>
+            <!-- ==================== SAVE AND RESET ==================== -->
 
-                <p>
-                    Yes. Open Privacy Settings and manage your
-                    listening activity and profile visibility
-                    preferences.
-                </p>
-            </details>
+            <section id="save-settings">
 
-
-            <details>
-                <summary>Why can I not download music with my current plan?</summary>
+                <h2>Save Your Preferences</h2>
 
                 <p>
-                    Music downloads are available with the Premium
-                    Subscription. Basic streaming plans do not
-                    include downloading features.
+                    Review your settings and save your preferred
+                    Spot Play experience.
                 </p>
-            </details>
-
-        </section>
-
-
-        <!-- ==================== 10. SAVE AND RESET SETTINGS ==================== -->
-
-        <section>
-            <h2>Save Your Preferences</h2>
-
-            <p>
-                Review your settings and save your preferences
-                to customize your Spot Play experience.
-            </p>
-
-            <form action="#" method="post">
 
                 <button type="submit">
-                    Save All Preferences
+                    Save All Settings
                 </button>
 
                 <button type="reset">
                     Reset Settings
                 </button>
 
-            </form>
+            </section>
+
+        </form>
+
+
+        <!-- ==================== SETTINGS HELP ==================== -->
+
+        <section id="settings-help">
+
+            <h2>Help and Support</h2>
+
+
+            <details>
+
+                <summary>How can I change the appearance of Spot Play?</summary>
+
+                <p>
+                    Visit Appearance Settings and select your
+                    preferred theme, text size, and display options.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>How can I control music playback?</summary>
+
+                <p>
+                    Visit Playback Settings to customize autoplay,
+                    shuffle, repeat mode, audio quality, and volume.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Can I change my notification preferences?</summary>
+
+                <p>
+                    Yes. You can enable or disable different
+                    notification categories and choose your
+                    preferred delivery method.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Can I download music using the Free Plan?</summary>
+
+                <p>
+                    No. Music downloads and offline listening
+                    are Premium subscription features.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>How are my settings saved?</summary>
+
+                <p>
+                    Spot Play is a frontend demonstration.
+                    Settings will be saved locally in your browser
+                    using JavaScript and browser storage.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Where can I manage my subscription?</summary>
+
+                <p>
+                    Visit your Profile page to view and manage
+                    your listening plan and subscription options.
+                </p>
+
+                <a href="profile.html#subscription">
+                    Go to My Profile
+                </a>
+
+            </details>
+
+
+            <details>
+
+                <summary>Where can I view my payment history?</summary>
+
+                <p>
+                    You can find your payment information and
+                    transaction statuses on your Profile page.
+                </p>
+
+                <a href="profile.html#payment-history">
+                    View Payment History
+                </a>
+
+            </details>
+
+        </section>
+
+
+        <!-- ==================== FINAL SETTINGS MESSAGE ==================== -->
+
+        <section id="settings-information">
+
+            <h2>Your Experience, Your Preferences</h2>
 
             <p>
-                Note: Saving and applying preferences will be
-                implemented using JavaScript and backend integration.
+                Spot Play gives you the flexibility to customize
+                your music experience and enjoy your favorite
+                songs in a way that suits you.
             </p>
+
+            <a href="home.html">Return to Home</a>
 
         </section>
 
@@ -825,7 +879,14 @@
 
     <footer>
 
-        <p><strong>Spot Play - Music Made Simple</strong></p>
+        <hr>
+
+        <h2>Spot Play - Music Made Simple</h2>
+
+        <p>
+            Discover music, enjoy your favorites, and support
+            Ethiopian artists.
+        </p>
 
         <p>Developed by Group 5, Section A</p>
 
@@ -833,21 +894,30 @@
             Addis Ababa Science and Technology University (AASTU)
         </p>
 
-        <p>
-            <small>
-                &copy; <time datetime="2026">2026</time> Spot Play.
-                All rights reserved.
-            </small>
-        </p>
+        <nav aria-label="Footer navigation">
 
-        <nav>
             <ul>
+
                 <li><a href="home.html">Home</a></li>
+
                 <li><a href="library.html">Library</a></li>
-                <li><a href="profile.html">My Profile</a></li>
+
+                <li><a href="profile.html">Profile</a></li>
+
                 <li><a href="setting.html">Settings</a></li>
+
             </ul>
+
         </nav>
+
+        <p>
+
+            <small>
+                &copy; <time datetime="2026">2026</time>
+                Spot Play. All rights reserved.
+            </small>
+
+        </p>
 
     </footer>
 
