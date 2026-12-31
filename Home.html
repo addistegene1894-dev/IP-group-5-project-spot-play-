@@ -1,424 +1,780 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+
+    <title>Spot Play | Music Made Simple</title>
+
+    <meta name="description"
+          content="Discover Ethiopian and international music with Spot Play. Explore songs, create playlists, and enjoy flexible music plans.">
+
+    <link rel="icon" href="Pics/favicon.png" type="image/png">
 </head>
+
 <body>
-<section class="hero">
 
-    <header class="hero-content">
-        <h1>Spot Play – Music Made Simple</h1>
-        
-        <p>
-            Discover. Listen. Enjoy. Your Music, Your Choice. 
-            Explore music, search for your favorite songs, and create playlists 
-            with flexible options that suit your budget.
-        </p>
-        <nav>
-            <a href="#Search">Search</a>|
-            <a href="#Music">Browse Music</a>|
-            <a href="#FAQ">FAQ</a>|
-            <a href="#Payment">Payment</a>|
-            <a href="Library.html">Library</a>|
-            <a href="Profile.html">Profile</a>
-            
+    <!-- ==================== HEADER ==================== -->
+
+    <header>
+
+        <h1>Spot Play</h1>
+
+        <p>Music Made Simple</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="home.html" aria-current="page">Home</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="setting.html">Settings</a></li>
+            </ul>
         </nav>
+
     </header>
 
-    <figure class="hero-image">
-        <img src="Pics/ML.png" alt="Illustration of a person listening to music">
-    </figure><hr>
 
-    
-</section>
+    <!-- ==================== MAIN CONTENT ==================== -->
 
-<section id="Search">
-    <form method="get">
-        <filedset><legend><h3>Search</h3></legend></filedset>
-        <feiledset>
-            <table>
-                <tr>
-                    <td><label for="title">Enter music title</label></td>
-                    <td><input id="title" name="st" type="text"><br></td>
-                </tr>
-                <tr>
-                    <td><label for="name">Enter Artist's Name</label></td>
-                    <td><input id="name" name="sa" type="text"><br></td>
-                </tr>
-                <tr>
-                    <td><label for="genre">Enter Music Genre</label></td>
-                    <td><input id="genre" name="sg" type="text"><br></td>
-                </tr>
-            </table>
-            <input type="submit" value="Submit">
-        </feiledset>
+    <main>
 
-    </form><hr>
-</section>
-    
-<section id="Music" class="song-card">
+        <!-- ==================== HERO SECTION ==================== -->
 
-    <header class="section-header">
-        <h2>Discover New Music</h2>
-        <p>Explore available songs and find music based on your interests.</p>
-    </header>
+        <section id="hero">
 
-    <article class="song-card">
-        <figure>
-            <img src="Pics/Monalisa.png" alt="Album cover for Monalisa">
-            <figcaption>LOJAY X SARZ Monalisa</figcaption>
-        </figure>
-        
-        <h3>Midnight Vibes</h3>
-        <p>Artist: LOJAY X SARZ</p>
+            <div>
+                <h2>Discover Music. Enjoy Every Moment.</h2>
 
-        <ul class="genre-list">
-            <li>Afrobeats</li>
-            <li>Chill</li>
-        </ul>
-        
-        <audio controls>
-            <source src="Music/LOJAY X SARZ - MONALISA.mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-        </audio>
-        
-        <a href="song-detail.html" class="view-details-link">View Details</a>
-    </article>
+                <p>
+                    Welcome to Spot Play, your destination for discovering
+                    Ethiopian and international music. Explore your favorite
+                    songs, create playlists, and enjoy music with flexible
+                    listening plans.
+                </p>
 
-    <article class="song-card">
-        <figure>
-            <img src="Pics/TM_LN.png" alt="Album cover for Lijemregne New">
-            <figcaption>Lijemregne New</figcaption>
-        </figure>
-        
-        <h3>Ethiopian Sunset</h3>
-        <p>Artist: Tamrat Desta</p>
-        
-        <ul class="genre-list">
-            <li>Traditional</li>
-            <li>Modern</li>
-        </ul>
-        
-        <audio controls>
-            <source src="Music/Lijemregne New.mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-        </audio>
-        
-        <a href="song-detail.html" class="view-details-link">View Details</a>
-    </article>
+                <a href="#music">Explore Music</a>
 
-    <article class="song-card">
-        <figure>
-            <img src="Pics/GLY.png" alt="Album cover for Girls Like You">
-            <figcaption>Girls Like You</figcaption>
-        </figure>
-        
-        <h3>Acoustic Soul</h3>
-        <p>Artist: Cardi B and Maron 5</p>
-        
-        <ul class="genre-list">
-            <li>Acoustic</li>
-            <li>R&amp;B</li>
-        </ul>
-        
-        <audio controls>
-            <source src="Music/Maroon 5 - Girls Like You ft. Cardi B (Official Music Video).mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-        </audio>
-        
-        <a href="song-detail.html" class="view-details-link">View Details</a>
-    </article>
+                <a href="#plans">Explore Plans</a>
+            </div>
 
-    <article class="song-card">
-        <figure>
-            <img src="Pics/ME_Bemn Kal.png" alt="Album cover for Bemn Kal">
-            <figcaption>Bemn Kal</figcaption>
-        </figure>
-        
-        <h3>Modern Ethiopian Song</h3>
-        <p>Artist: Mastewal Eyayu</p>
-        
-        <ul class="genre-list">
-            <li>Modern</li>
-            <li>A Ethiopian Song</li>
-        </ul>
-        
-        <audio controls>
-             <source src="Music/ela_tv_Mastewal_Eyayu_Bemen_Kal_በምን_ቃል_New_Ethiopian_M.mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-        </audio>
-        
-        <a href="#" class="view-details-link">View Details</a>
-    </article>
+            <figure>
+                <img src="Pics/ML.png"
+                     alt="Spot Play music discovery banner">
 
-    <article class="song-card">
-        <figure>
-            <img src="Pics/ME_Embi.png" alt="Album cover for Embi">
-            <figcaption>Embi</figcaption>
-        </figure>
-        
-        <h3>Modern Ethiopian Song</h3>
-        <p>Artist: Mastewal Eyayu</p>
-        
-        <ul class="genre-list">
-            <li>Modern</li>
-            <li>A Ethiopian Song</li>
-        </ul>
-        
-        <audio controls>
-            <source src="Music/ela_tv_Mastewal_Eyayu_Embi_እምቢ_New_Ethiopian_Music_202.mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-        </audio>
-        
-        <a href="#" class="view-details-link">View Details</a>
-    </article>
+                <figcaption>
+                    Discover music that matches your mood.
+                </figcaption>
+            </figure>
 
-</section>
-
-<section id="FAQ">
-    <h3>FAQ</h3>
-    <details>
-        <summary>What does Spot play has to offer?</summary>
-        <ul>
-            <li><p>Spot play has a variety of functionalities including Packages, song leasing, subscriptions and local payment options</p></li>
-        </ul>
-    </details>
-    <details>
-        <summary>What are teh current payment options?</summary>
-        <ul>
-            <li><p>TeleBirr</p></li>
-            <li><p>CBE</p></li>
-            <li><p>CBE Birr</p></li>
-        </ul>
-    </details>
-    <details>
-        <summary>Is it secure?</summary>
-        <ul>
-            <li><p>Spot play has a payment checking staff behind the software to approve every payment and in the events such as double payment, insufficient balance etc.</p></li>
-        </ul>
-    </details>
-    <details>
-        <summary>What is the purpose of Spot play?</summary>
-        <ul>
-            <li><p>Spot play aims to introduce a platform that Ethiopian local artists can get listeners without much competition from more established artists abroad.</p></li>
-            <li><p>Spot play aims to popularize the music streaming industry in Ethiopia.</p></li>
-            <li><p>Spot play aims to benefit artists in the music industry of Ethiopian origin by providing higher royality checks while simultaneously earning profit through the services it offers to listeners.</p></li>
-        </ul>
-    </details>
+        </section>
 
 
-</section>
-    
-<aside id="free-listening">
+        <!-- ==================== MUSIC SEARCH ==================== -->
 
-    <h2>Enjoy 30 Free Songs Every Month!</h2>
+        <section id="search">
 
-    <p>
-        Listen to your favorite music for free.
-        Enjoy up to 30 songs every month.
-    </p>
+            <h2>Find Your Favorite Music</h2>
 
-    
-    <label for="free-quota">Monthly Free Listening Quota:</label>
+            <p>
+                Search for music using a song title, artist name,
+                or music genre.
+            </p>
 
-    <progress id="free-quota" value="15" max="30">
-        15 out of 30 songs used
-    </progress>
+            <form action="#music" method="get">
 
-    <p>15 of 30 free songs used.</p>
+                <fieldset>
 
-</aside>
+                    <legend>Music Search</legend>
 
-<section id="packages">
+                    <label for="song-search">Song Title:</label>
+                    <input type="search"
+                           id="song-search"
+                           name="song"
+                           placeholder="Enter song title">
 
-    <h2>Choose Your Plan</h2>
- 
-    <article>
+                    <label for="artist-search">Artist:</label>
+                    <input type="search"
+                           id="artist-search"
+                           name="artist"
+                           placeholder="Enter artist name">
 
-        <h3>Daily Plan</h3>
+                    <label for="genre-search">Music Genre:</label>
+                    <select id="genre-search" name="genre">
 
-        <p>Enjoy music for one day.</p>
+                        <option value="all">All Genres</option>
+                        <option value="afrobeats">Afrobeats</option>
+                        <option value="pop">Pop</option>
+                        <option value="rnb">R&B</option>
+                        <option value="acoustic">Acoustic</option>
+                        <option value="ethiopian">Ethiopian Music</option>
+                        <option value="traditional">Traditional Music</option>
 
-        <ul>
-            <li>One-day access</li>
-            <li>Access to music library</li>
-            <li>High-quality audio</li>
-        </ul>
+                    </select>
 
-       
-        <p>Price: <data value="20">20 ETB</data></p>
+                    <button type="submit">Search Music</button>
+                    <button type="reset">Clear</button>
 
-        <button type="button">Choose Daily Plan</button>
+                </fieldset>
 
-    </article>
-    
-    <article>
+            </form>
 
-        <h3>Weekly Plan</h3>
+            <p>
+                <small>
+                    Music search and filtering will be implemented
+                    using JavaScript.
+                </small>
+            </p>
 
-        <p>Enjoy music throughout the week.</p>
+        </section>
 
-        <ul>
-            <li>Seven-day access</li>
-            <li>Access to music library</li>
-            <li>High-quality audio</li>
-        </ul>
 
-        <p>Price: <data value="100">100 ETB</data></p>
+        <!-- ==================== MUSIC COLLECTION ==================== -->
 
-        <button type="button">Choose Weekly Plan</button>
+        <section id="music">
 
-    </article>
-    
-    <article>
+            <h2>Discover New Music</h2>
 
-        <h3>Monthly Plan</h3>
+            <p>
+                Explore some of the songs available in the Spot Play
+                music collection.
+            </p>
 
-        <p>Enjoy music every month.</p>
+            <!-- Song 1 -->
 
-        <ul>
-            <li>Thirty-day access</li>
-            <li>Access to music library</li>
-            <li>High-quality audio</li>
-        </ul>
+            <article>
 
-        <p>Price: <data value="300">300 ETB</data></p>
+                <figure>
+                    <img src="Pics/Monalisa.png"
+                         alt="Monalisa song cover">
 
-        <button type="button">Choose Monthly Plan</button>
+                    <figcaption>Monalisa</figcaption>
+                </figure>
 
-    </article>
+                <h3>Monalisa</h3>
 
-    <table>
+                <p><strong>Artist:</strong> LOJAY X SARZ</p>
+                <p><strong>Genre:</strong> Afrobeats</p>
 
-        <thead>
-            <tr>
-                <th>Feature</th>
-                <th>Daily</th>
-                <th>Weekly</th>
-                <th>Monthly</th>
-            </tr>
-        </thead>
+                <audio controls preload="metadata">
 
-        <tbody>
-            <tr>
-                <td>Duration</td>
-                <td>1 Day</td>
-                <td>7 Days</td>
-                <td>30 Days</td>
-            </tr>
+                    <source src="Music/LOJAY X SARZ - MONALISA.mp3"
+                            type="audio/mpeg">
 
-            <tr>
-                <td>Music Access</td>
-                <td>Yes</td>
-                <td>Yes</td>
-                <td>Yes</td>
-            </tr>
-        </tbody>
+                    Your browser does not support audio playback.
 
-    </table>
+                </audio>
 
-</section>
-    
-<section id="leasing">
+                <p>
+                    <a href="library.html">
+                        Explore in Your Library
+                    </a>
+                </p>
 
-    <h2>Lease Your Favorite Songs</h2>
+            </article>
 
-    <p>
-        Choose your preferred leasing duration
-        and enjoy your favorite music.
-    </p>
-    
-    <form action="#" method="get">
 
-        <label for="lease-duration">
-            Select Lease Duration:
-        </label>
- 
-        <select id="lease-duration" name="duration">
+            <!-- Song 2 -->
 
-            <option value="day">One Day</option>
+            <article>
 
-            <option value="week">One Week</option>
+                <figure>
+                    <img src="Pics/TM_LN.png"
+                         alt="Lijemregne New song cover">
 
-            <option value="month">One Month</option>
+                    <figcaption>Lijemregne New</figcaption>
+                </figure>
 
-        </select>
-    
+                <h3>Lijemregne New</h3>
+
+                <p><strong>Artist:</strong> Tamrat Desta</p>
+                <p><strong>Genre:</strong> Ethiopian Music</p>
+
+                <audio controls preload="metadata">
+
+                    <source src="Music/Lijemregne New.mp3"
+                            type="audio/mpeg">
+
+                    Your browser does not support audio playback.
+
+                </audio>
+
+                <p>
+                    <a href="library.html">
+                        Explore in Your Library
+                    </a>
+                </p>
+
+            </article>
+
+
+            <!-- Song 3 -->
+
+            <article>
+
+                <figure>
+                    <img src="Pics/GLY.png"
+                         alt="Girls Like You song cover">
+
+                    <figcaption>Girls Like You</figcaption>
+                </figure>
+
+                <h3>Girls Like You</h3>
+
+                <p><strong>Artist:</strong> Maroon 5 ft. Cardi B</p>
+                <p><strong>Genre:</strong> Pop</p>
+
+                <audio controls preload="metadata">
+
+                    <source src="Music/Maroon 5 - Girls Like You ft. Cardi B (Official Music Video).mp3"
+                            type="audio/mpeg">
+
+                    Your browser does not support audio playback.
+
+                </audio>
+
+                <p>
+                    <a href="library.html">
+                        Explore in Your Library
+                    </a>
+                </p>
+
+            </article>
+
+
+            <!-- Song 4 -->
+
+            <article>
+
+                <figure>
+                    <img src="Pics/ME_Bemn Kal.png"
+                         alt="Bemen Kal song cover">
+
+                    <figcaption>Bemen Kal</figcaption>
+                </figure>
+
+                <h3>Bemen Kal</h3>
+
+                <p><strong>Artist:</strong> Mastewal Eyayu</p>
+                <p><strong>Genre:</strong> Ethiopian Music</p>
+
+                <audio controls preload="metadata">
+
+                    <source src="Music/ela_tv_Mastewal_Eyayu_Bemen_Kal_በምን_ቃል_New_Ethiopian_M.mp3"
+                            type="audio/mpeg">
+
+                    Your browser does not support audio playback.
+
+                </audio>
+
+                <p>
+                    <a href="library.html">
+                        Explore in Your Library
+                    </a>
+                </p>
+
+            </article>
+
+
+            <!-- Song 5 -->
+
+            <article>
+
+                <figure>
+                    <img src="Pics/ME_Embi.png"
+                         alt="Embi song cover">
+
+                    <figcaption>Embi</figcaption>
+                </figure>
+
+                <h3>Embi</h3>
+
+                <p><strong>Artist:</strong> Mastewal Eyayu</p>
+                <p><strong>Genre:</strong> Ethiopian Music</p>
+
+                <audio controls preload="metadata">
+
+                    <source src="Music/ela_tv_Mastewal_Eyayu_Embi_እምቢ_New_Ethiopian_Music_202.mp3"
+                            type="audio/mpeg">
+
+                    Your browser does not support audio playback.
+
+                </audio>
+
+                <p>
+                    <a href="library.html">
+                        Explore in Your Library
+                    </a>
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- ==================== ETHIOPIAN MUSIC ==================== -->
+
+        <section id="ethiopian-music">
+
+            <h2>Celebrate Ethiopian Music</h2>
+
+            <p>
+                Spot Play supports the discovery and appreciation of
+                Ethiopian music by providing a place to explore songs
+                from Ethiopian artists and enjoy different musical styles.
+            </p>
+
+            <p>
+                Discover traditional sounds, modern Ethiopian music,
+                and talented local artists.
+            </p>
+
+            <a href="#music">Explore Ethiopian Songs</a>
+
+        </section>
+
+
+        <!-- ==================== MUSIC PLANS ==================== -->
+
+        <section id="plans">
+
+            <h2>Choose Your Listening Plan</h2>
+
+            <p>
+                Spot Play provides different listening options so that
+                users can enjoy music according to their needs and budget.
+            </p>
+
+
+            <!-- Free Plan -->
+
+            <article>
+
+                <h3>Free Plan</h3>
+
+                <p>
+                    Start enjoying music without purchasing a package
+                    or subscription.
+                </p>
+
+                <ul>
+                    <li>30 music records every month.</li>
+                    <li>One record represents one song.</li>
+                    <li>Monthly allowance resets at the beginning
+                        of the next month.</li>
+                    <li>Access to the available music collection.</li>
+                </ul>
+
+                <a href="profile.html#plans">View Your Plan</a>
+
+            </article>
+
+
+            <!-- Song Packages -->
+
+            <article>
+
+                <h3>Song Packages</h3>
+
+                <p>
+                    Purchase additional music records when you need
+                    more songs beyond your free monthly allowance.
+                </p>
+
+                <ul>
+                    <li>20 Music Records</li>
+                    <li>50 Music Records</li>
+                    <li>100 Music Records</li>
+                    <li>500 Music Records</li>
+                </ul>
+
+                <p>
+                    Packages may have different expiration periods,
+                    such as daily, weekly, or monthly, depending
+                    on the selected package.
+                </p>
+
+                <a href="profile.html#plans">Explore Packages</a>
+
+            </article>
+
+
+            <!-- Song Leasing -->
+
+            <article>
+
+                <h3>Song and Playlist Leasing</h3>
+
+                <p>
+                    Lease individual songs or complete playlists
+                    for a selected period.
+                </p>
+
+                <ul>
+                    <li>Lease individual songs.</li>
+                    <li>Lease complete playlists.</li>
+                    <li>Choose a daily, weekly, or monthly duration.</li>
+                    <li>Renew a lease when it expires.</li>
+                </ul>
+
+                <a href="profile.html#plans">Explore Leasing</a>
+
+            </article>
+
+
+            <!-- Basic Subscription -->
+
+            <article>
+
+                <h3>Basic Subscription</h3>
+
+                <p>
+                    Enjoy unlimited music streaming while your
+                    subscription is active.
+                </p>
+
+                <ul>
+                    <li>Unlimited music streaming.</li>
+                    <li>Available for daily, weekly, or monthly
+                        subscription periods.</li>
+                    <li>Does not include music downloads.</li>
+                    <li>You can unsubscribe at any time.</li>
+                </ul>
+
+                <a href="profile.html#plans">Explore Basic Plan</a>
+
+            </article>
+
+
+            <!-- Premium Subscription -->
+
+            <article>
+
+                <h3>Premium Subscription</h3>
+
+                <p>
+                    Enjoy additional features and a more complete
+                    music experience with Premium.
+                </p>
+
+                <ul>
+                    <li>Unlimited music streaming while active.</li>
+                    <li>Create and manage playlists.</li>
+                    <li>Download available music.</li>
+                    <li>Share songs and playlists.</li>
+                    <li>Enjoy offline listening.</li>
+                    <li>Available for daily, weekly, or monthly
+                        subscriptions.</li>
+                </ul>
+
+                <a href="profile.html#plans">Explore Premium</a>
+
+            </article>
+
+            <p>
+                <small>
+                    Package prices and subscription charges are
+                    displayed when selecting a plan. All payments
+                    are made in Ethiopian Birr (ETB).
+                </small>
+            </p>
+
+        </section>
+
+
+        <!-- ==================== PAYMENT INFORMATION ==================== -->
+
+        <section id="payment">
+
+            <h2>Payment Information</h2>
+
+            <p>
+                Spot Play supports local payment options to make
+                purchasing music packages, leasing songs, and
+                subscribing easier for users.
+            </p>
+
+
+            <h3>Available Payment Methods</h3>
+
+            <ul>
+
+                <li>
+                    <strong>Telebirr</strong>
+                    <p>
+                        Make payments using the Telebirr mobile
+                        payment service.
+                    </p>
+
+                    <img src="Pics/Telebirr.png"
+                         alt="Telebirr payment logo">
+                </li>
+
+
+                <li>
+                    <strong>CBE Birr</strong>
+                    <p>
+                        Use CBE Birr for your Spot Play payments.
+                    </p>
+
+                    <img src="Pics/CBE-birr.png"
+                         alt="CBE Birr payment logo">
+                </li>
+
+
+                <li>
+                    <strong>CBE Mobile Banking</strong>
+                    <p>
+                        Make payments through Commercial Bank of
+                        Ethiopia mobile banking.
+                    </p>
+
+                    <img src="Pics/CBE.png"
+                         alt="Commercial Bank of Ethiopia logo">
+                </li>
+
+            </ul>
+
+
+            <h3>How the Payment Process Works</h3>
+
+            <ol>
+
+                <li>
+                    Select your preferred music package, lease,
+                    or subscription.
+                </li>
+
+                <li>
+                    Review the selected service and its payment
+                    amount in Ethiopian Birr.
+                </li>
+
+                <li>
+                    Choose an available payment method.
+                </li>
+
+                <li>
+                    Complete the payment using the selected
+                    banking or mobile payment service.
+                </li>
+
+                <li>
+                    Submit your payment information for verification.
+                </li>
+
+                <li>
+                    Payment staff review and approve or reject
+                    the submitted payment.
+                </li>
+
+                <li>
+                    Access to the purchased service is granted
+                    after successful payment approval.
+                </li>
+
+            </ol>
+
+            <p>
+                <strong>Important:</strong>
+                Payment submission does not automatically activate
+                a purchased service. Payment staff must first
+                verify and approve the payment.
+            </p>
+
+            <a href="profile.html#payment-history">
+                View Payment Information
+            </a>
+
+        </section>
+
+
+        <!-- ==================== FREQUENTLY ASKED QUESTIONS ==================== -->
+
+        <section id="faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+
+            <details>
+
+                <summary>What is Spot Play?</summary>
+
+                <p>
+                    Spot Play is a music streaming system that allows
+                    users to discover and enjoy Ethiopian and
+                    international music through different listening
+                    plans.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>How many songs can I listen to for free?</summary>
+
+                <p>
+                    The Free Plan provides 30 music records per month.
+                    One music record represents one song.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>What happens when I use all my free records?</summary>
+
+                <p>
+                    You can wait until your monthly allowance resets,
+                    purchase a song package, lease songs or playlists,
+                    or subscribe to a listening plan.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>What is the difference between Basic and Premium?</summary>
+
+                <p>
+                    Both plans provide unlimited streaming while the
+                    subscription is active. Premium additionally
+                    provides features such as playlist management,
+                    downloads, sharing, and offline listening.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Can I lease an individual song?</summary>
+
+                <p>
+                    Yes. You can lease an individual song or a
+                    complete playlist for a selected period.
+                    You can also renew a lease when it expires.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Can I cancel my subscription?</summary>
+
+                <p>
+                    Yes. You can unsubscribe from your subscription
+                    at any time.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Which payment methods are available?</summary>
+
+                <p>
+                    Spot Play provides payment options such as
+                    Telebirr, CBE Birr, and CBE Mobile Banking.
+                    Payments are made in Ethiopian Birr.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>How long does payment approval take?</summary>
+
+                <p>
+                    Submitted payments must be reviewed by payment
+                    staff. Your purchased service becomes available
+                    after the payment is successfully approved.
+                </p>
+
+            </details>
+
+
+            <details>
+
+                <summary>Can I download music with the Basic Plan?</summary>
+
+                <p>
+                    No. Music downloading and offline listening
+                    are Premium subscription features.
+                </p>
+
+            </details>
+
+        </section>
+
+
+        <!-- ==================== CALL TO ACTION ==================== -->
+
+        <section id="get-started">
+
+            <h2>Ready to Enjoy Your Music?</h2>
+
+            <p>
+                Explore your favorite songs, organize your music,
+                and choose the listening plan that works for you.
+            </p>
+
+            <a href="library.html">Open Your Library</a>
+
+            <a href="profile.html">Manage Your Account</a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer>
+
+        <hr>
+
+        <h2>Spot Play - Music Made Simple</h2>
+
         <p>
-            Example lease period:
-            <time datetime="P1D">One Day</time>
+            Discover music, enjoy your favorites, and support
+            Ethiopian artists.
         </p>
 
-        <button type="submit">Lease Song</button>
+        <p>
+            Developed by Group 5, Section A
+        </p>
 
-    </form>
+        <p>
+            Addis Ababa Science and Technology University (AASTU)
+        </p>
 
-</section>
-    
-    
-<section id="Payment" class="payment-info">
-    
-    <header class="section-header">
-        <h2>Payment Information</h2>
-        <p>Simple, secure, and flexible payment options in Ethiopian Birr (ETB).</p>
-    </header>
+        <nav aria-label="Footer navigation">
 
-    <article class="payment-steps">
-        <h3>How to Complete Your Payment</h3>
-        <ol>
-            <li>Select your preferred music package, lease duration, or subscription plan.</li>
-            <li>Click the "Checkout" or "Subscribe" button.</li>
-            <li>Choose your preferred payment method from the available options.</li>
-            <li>Confirm the payment on your mobile device or banking app.</li>
-            <li>Once confirmed, your premium access will be activated immediately!</li>
-        </ol>
-    </article>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="setting.html">Settings</a></li>
+            </ul>
 
-    <article class="payment-methods">
-        <h3>Accepted Payment Methods</h3>
-        <p>We accept the following secure payment options:</p>
-        <ul>
-            <li>Telebirr</li>
-            <li>CBE birr</li>
-            <li>CBE mobile banking</li>
-        </ul>
-        
-        <table>
-            <tr>
-                <td><img src="Pics/Telebirr.png" alt="Telebirr Payment Logo"></td>
-                <td><img src="Pics/CBE-birr.png" alt="CBE Birr Payment Logo"></td>
-                <td><img src="Pics/CBE.png" alt="Awash Bank Payment Logo"></td>
-            </tr>
-        </table>
-    
-    </article>
+        </nav>
 
-</section>
+        <p>
+            <small>
+                &copy; <time datetime="2026">2026</time>
+                Spot Play. All rights reserved.
+            </small>
+        </p>
 
-<footer>
-    
-    <hr>
-  
-    <address>
-        Developed by Group 5, Section A<br>
-        Department of Software Engineering<br>
-        Addis Ababa Science and Technology University (AASTU)
-    </address>
-    
-    <p>
-        Contact:
-        <a href="mailto:spotplay@example.com">
-            Spot Play Team
-        </a>
-    </p>
+    </footer>
 
-    <small>
-        &copy; 2026 Spot Play. All rights reserved.
-    </small>
-    
-</footer>
-    
 </body>
 </html>
