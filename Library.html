@@ -1,390 +1,989 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spot Play - My Library</title>
+
+    <title>My Library | Spot Play</title>
+
+    <meta name="description"
+          content="Manage your music collection, playlists, recently played songs, leased music, and downloads with Spot Play.">
+
+    <link rel="icon" href="Pics/favicon.png" type="image/png">
 </head>
+
 <body>
 
+    <!-- ==================== HEADER ==================== -->
+
     <header>
-        <h1>My Library</h1>
-        <p>Your playlists, leases, and downloads</p>
+
+        <h1>Spot Play</h1>
+
+        <p>Music Made Simple</p>
 
         <nav aria-label="Main navigation">
+
             <ul>
-                <li><a href="Home.html">Home</a></li>
-                <li><a href="Library.html">Library</a></li>
-                <li><a href="Profile.html">Profile</a></li>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="library.html" aria-current="page">Library</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="setting.html">Settings</a></li>
             </ul>
+
         </nav>
+
+
+        <!-- Main Library Search -->
+
+        <form action="#library-content" method="get" role="search">
+
+            <label for="library-search">Search your library:</label>
+
+            <input type="search"
+                   id="library-search"
+                   name="search"
+                   placeholder="Search songs, artists, or playlists">
+
+            <button type="submit">Search</button>
+
+        </form>
+
     </header>
 
-    <main>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+
+    <main id="library-content">
+
+        <h1>My Library</h1>
+
+        <p>
+            Your personal music space. Explore your playlists,
+            recently played songs, leased music, and downloads
+            all in one place.
+        </p>
+
+
+        <!-- ==================== LIBRARY OVERVIEW ==================== -->
 
         <section id="library-overview">
-            <header>
-                <h2>Your Music Overview</h2>
-                <p>A quick look at your music collection.</p>
-            </header>
+
+            <h2>Your Music Overview</h2>
+
+            <p>
+                Get a quick overview of your music collection
+                and listening activity.
+            </p>
 
             <ul>
-                <li><strong>Playlists:</strong> 3 collections</li>
-                <li><strong>Recently Played:</strong> 5 songs</li>
-                <li><strong>Leased Songs:</strong> 3 songs</li>
-                <li><strong>Downloaded Songs:</strong> 2 songs</li>
-                <li><strong>Free Listening:</strong> 12 of 30 songs used</li>
+
+                <li>
+                    <strong>Playlists:</strong>
+                    3 collections
+                </li>
+
+                <li>
+                    <strong>Recently Played:</strong>
+                    5 songs
+                </li>
+
+                <li>
+                    <strong>Leased Songs:</strong>
+                    3 songs
+                </li>
+
+                <li>
+                    <strong>Downloaded Songs:</strong>
+                    2 songs
+                </li>
+
+                <li>
+                    <strong>Free Listening:</strong>
+                    18 of 30 records used
+                </li>
+
             </ul>
+
         </section>
+
+
+        <!-- ==================== LIBRARY SECTION NAVIGATION ==================== -->
 
         <nav aria-label="Library sections">
+
+            <h2>Explore Your Library</h2>
+
             <ul>
-                <li><a href="#playlists">Playlists</a></li>
-                <li><a href="#recent">Recent</a></li>
-                <li><a href="#leased">Leased</a></li>
-                <li><a href="#downloads">Downloaded</a></li>
+
+                <li><a href="#playlists">Your Playlists</a></li>
+
+                <li><a href="#recent">Recently Played</a></li>
+
+                <li><a href="#leased">Leased Music</a></li>
+
+                <li><a href="#downloads">Downloaded Music</a></li>
+
                 <li><a href="#free-listening">Free Listening</a></li>
+
             </ul>
+
         </nav>
 
-        <section id="library-search">
-            <header>
-                <h2>Search Your Library</h2>
-                <p>Find songs, artists, or music in your collection.</p>
-            </header>
 
-            <form action="#" method="get">
-                <fieldset>
-                    <legend>Library Search</legend>
-
-                    <label for="library-query">Song title:</label>
-                    <input type="search" id="library-query" name="song"
-                           placeholder="Enter song name">
-
-                    <label for="artist-query">Artist:</label>
-                    <input type="text" id="artist-query" name="artist"
-                           placeholder="Enter artist name">
-
-                    <label for="library-category">Search category:</label>
-                    <select id="library-category" name="category">
-                        <option value="all">All Library</option>
-                        <option value="playlists">Playlists</option>
-                        <option value="recent">Recently Played</option>
-                        <option value="leased">Leased Music</option>
-                        <option value="downloads">Downloaded Music</option>
-                    </select>
-
-                    <button type="submit">Search</button>
-                    <button type="reset">Clear</button>
-                </fieldset>
-            </form>
-            <p><small>Search is a demonstration form and does not filter music yet.</small></p>
-        </section>
+        <!-- ==================== PLAYLISTS ==================== -->
 
         <section id="playlists">
+
             <h2>Your Playlists</h2>
 
-            <details>
-                <summary>My Favorites</summary>
-                <p>Your favorite songs collected in one place.</p>
-                <ol>
-                    <li>LOJAY X SARZ - MONALISA</li>
-                    <li>Girls Like You - Maroon 5 ft. Cardi B</li>
-                </ol>
-            </details>
+            <p>
+                Organize your favorite songs into collections
+                and enjoy music according to your mood.
+            </p>
 
-            <details>
-                <summary>Ethiopian Music</summary>
-                <p>A collection of Ethiopian music.</p>
-                <ol>
-                    <li>Bemen Kal - Mastewal Eyayu</li>
-                    <li>Embi - Mastewal Eyayu</li>
-                    <li>Lijemregne New - Tamrat Desta</li>
-                </ol>
-            </details>
 
-            <details>
-                <summary>Chill Vibes</summary>
-                <p>Music for relaxing and unwinding.</p>
-                <ol>
-                    <li>Girls Like You - Maroon 5 ft. Cardi B</li>
-                    <li>Monalisa - LOJAY X SARZ</li>
-                </ol>
-            </details>
-
-            <h3>Create a New Playlist</h3>
-
-            <form action="#" method="get">
-                <fieldset>
-                    <legend>Playlist Details</legend>
-
-                    <label for="playlist-name">Playlist name:</label>
-                    <input type="text" id="playlist-name" name="playlist-name"
-                           placeholder="Enter playlist name" required>
-
-                    <label for="playlist-description">Description:</label>
-                    <textarea id="playlist-description" name="description"
-                              rows="3" placeholder="Describe your playlist"></textarea>
-
-                    <button type="submit">Create Playlist</button>
-                    <button type="reset">Clear</button>
-                </fieldset>
-            </form>
-            <p><small>Playlist creation is a demonstration form and does not save playlists yet.</small></p>
-        </section>
-
-        <section id="recent">
-            <header>
-                <h2>Recently Played</h2>
-                <p>Replay songs you've recently enjoyed.</p>
-            </header>
+            <!-- Playlist 1 -->
 
             <article>
+
                 <figure>
-                    <img src="Pics/Monalisa.png" alt="Monalisa album cover">
-                    <figcaption>Monalisa</figcaption>
+
+                    <img src="Pics/Monalisa.png"
+                         alt="My Favorites playlist cover">
+
+                    <figcaption>My Favorites</figcaption>
+
                 </figure>
 
-                <h3>LOJAY X SARZ - MONALISA</h3>
-                <p>Artist: LOJAY X SARZ</p>
-                <p>Genre: Afrobeats</p>
+                <h3>My Favorites</h3>
 
-                <audio controls>
-                    <source src="Music/LOJAY X SARZ - MONALISA.mp3"
-                            type="audio/mpeg">
-                    Your browser does not support audio playback.
-                </audio>
+                <p>
+                    Your favorite songs collected in one place.
+                </p>
+
+                <p><strong>Number of songs:</strong> 2</p>
+
+                <details>
+
+                    <summary>View Playlist Songs</summary>
+
+                    <ol>
+
+                        <li>
+                            Monalisa - LOJAY X SARZ
+                        </li>
+
+                        <li>
+                            Girls Like You - Maroon 5 ft. Cardi B
+                        </li>
+
+                    </ol>
+
+                </details>
+
+                <button type="button">Edit Playlist</button>
+
+                <button type="button">Delete Playlist</button>
+
             </article>
 
+
+            <!-- Playlist 2 -->
+
             <article>
+
                 <figure>
-                    <img src="Pics/ME_Embi.png" alt="Embi album cover">
+
+                    <img src="Pics/ME_Embi.png"
+                         alt="Ethiopian Music playlist cover">
+
+                    <figcaption>Ethiopian Music</figcaption>
+
+                </figure>
+
+                <h3>Ethiopian Music</h3>
+
+                <p>
+                    A collection of Ethiopian songs and artists.
+                </p>
+
+                <p><strong>Number of songs:</strong> 3</p>
+
+                <details>
+
+                    <summary>View Playlist Songs</summary>
+
+                    <ol>
+
+                        <li>
+                            Bemen Kal - Mastewal Eyayu
+                        </li>
+
+                        <li>
+                            Embi - Mastewal Eyayu
+                        </li>
+
+                        <li>
+                            Lijemregne New - Tamrat Desta
+                        </li>
+
+                    </ol>
+
+                </details>
+
+                <button type="button">Edit Playlist</button>
+
+                <button type="button">Delete Playlist</button>
+
+            </article>
+
+
+            <!-- Playlist 3 -->
+
+            <article>
+
+                <figure>
+
+                    <img src="Pics/GLY.png"
+                         alt="Chill Vibes playlist cover">
+
+                    <figcaption>Chill Vibes</figcaption>
+
+                </figure>
+
+                <h3>Chill Vibes</h3>
+
+                <p>
+                    Relax and enjoy music selected for your
+                    peaceful moments.
+                </p>
+
+                <p><strong>Number of songs:</strong> 2</p>
+
+                <details>
+
+                    <summary>View Playlist Songs</summary>
+
+                    <ol>
+
+                        <li>
+                            Girls Like You - Maroon 5 ft. Cardi B
+                        </li>
+
+                        <li>
+                            Monalisa - LOJAY X SARZ
+                        </li>
+
+                    </ol>
+
+                </details>
+
+                <button type="button">Edit Playlist</button>
+
+                <button type="button">Delete Playlist</button>
+
+            </article>
+
+
+            <!-- Create Playlist -->
+
+            <section id="create-playlist">
+
+                <h3>Create a New Playlist</h3>
+
+                <p>
+                    Create your own music collection by giving
+                    your playlist a name and description.
+                </p>
+
+                <form action="#playlists" method="get">
+
+                    <fieldset>
+
+                        <legend>Playlist Details</legend>
+
+                        <label for="playlist-name">
+                            Playlist Name:
+                        </label>
+
+                        <input type="text"
+                               id="playlist-name"
+                               name="playlist-name"
+                               placeholder="Enter playlist name"
+                               required
+                               maxlength="50">
+
+                        <label for="playlist-description">
+                            Description:
+                        </label>
+
+                        <textarea id="playlist-description"
+                                  name="description"
+                                  rows="4"
+                                  placeholder="Describe your playlist"></textarea>
+
+                        <button type="submit">
+                            Create Playlist
+                        </button>
+
+                        <button type="reset">
+                            Clear
+                        </button>
+
+                    </fieldset>
+
+                </form>
+
+                <p>
+                    <small>
+                        Playlist creation and management will be
+                        implemented using JavaScript.
+                    </small>
+                </p>
+
+            </section>
+
+        </section>
+
+
+        <!-- ==================== RECENTLY PLAYED ==================== -->
+
+        <section id="recent">
+
+            <h2>Recently Played</h2>
+
+            <p>
+                Return to the songs you have recently enjoyed.
+            </p>
+
+
+            <!-- Song 1 -->
+
+            <article>
+
+                <figure>
+
+                    <img src="Pics/Monalisa.png"
+                         alt="Monalisa album cover">
+
+                    <figcaption>Monalisa</figcaption>
+
+                </figure>
+
+                <h3>Monalisa</h3>
+
+                <p><strong>Artist:</strong> LOJAY X SARZ</p>
+
+                <p><strong>Genre:</strong> Afrobeats</p>
+
+                <audio controls preload="metadata">
+
+                    <source src="Music/LOJAY X SARZ - MONALISA.mp3"
+                            type="audio/mpeg">
+
+                    Your browser does not support audio playback.
+
+                </audio>
+
+                <button type="button">
+                    Add to Playlist
+                </button>
+
+            </article>
+
+
+            <!-- Song 2 -->
+
+            <article>
+
+                <figure>
+
+                    <img src="Pics/ME_Embi.png"
+                         alt="Embi album cover">
+
                     <figcaption>Embi</figcaption>
+
                 </figure>
 
                 <h3>Embi</h3>
-                <p>Artist: Mastewal Eyayu</p>
-                <p>Genre: Ethiopian Music</p>
 
-                <audio controls>
+                <p><strong>Artist:</strong> Mastewal Eyayu</p>
+
+                <p><strong>Genre:</strong> Ethiopian Music</p>
+
+                <audio controls preload="metadata">
+
                     <source src="Music/ela_tv_Mastewal_Eyayu_Embi_እምቢ_New_Ethiopian_Music_202.mp3"
                             type="audio/mpeg">
+
                     Your browser does not support audio playback.
+
                 </audio>
+
+                <button type="button">
+                    Add to Playlist
+                </button>
+
             </article>
 
+
+            <!-- Song 3 -->
+
             <article>
+
                 <figure>
-                    <img src="Pics/ME_Bemn Kal.png" alt="Bemen Kal album cover">
+
+                    <img src="Pics/ME_Bemn Kal.png"
+                         alt="Bemen Kal album cover">
+
                     <figcaption>Bemen Kal</figcaption>
+
                 </figure>
 
                 <h3>Bemen Kal</h3>
-                <p>Artist: Mastewal Eyayu</p>
-                <p>Genre: Ethiopian Music</p>
 
-                <audio controls>
+                <p><strong>Artist:</strong> Mastewal Eyayu</p>
+
+                <p><strong>Genre:</strong> Ethiopian Music</p>
+
+                <audio controls preload="metadata">
+
                     <source src="Music/ela_tv_Mastewal_Eyayu_Bemen_Kal_በምን_ቃል_New_Ethiopian_M.mp3"
                             type="audio/mpeg">
+
                     Your browser does not support audio playback.
+
                 </audio>
+
+                <button type="button">
+                    Add to Playlist
+                </button>
+
             </article>
 
+
+            <!-- Song 4 -->
+
             <article>
+
                 <figure>
-                    <img src="Pics/GLY.png" alt="Girls Like You album cover">
+
+                    <img src="Pics/GLY.png"
+                         alt="Girls Like You album cover">
+
                     <figcaption>Girls Like You</figcaption>
+
                 </figure>
 
                 <h3>Girls Like You</h3>
-                <p>Artist: Maroon 5 ft. Cardi B</p>
-                <p>Genre: Pop</p>
 
-                <audio controls>
+                <p><strong>Artist:</strong> Maroon 5 ft. Cardi B</p>
+
+                <p><strong>Genre:</strong> Pop</p>
+
+                <audio controls preload="metadata">
+
                     <source src="Music/Maroon 5 - Girls Like You ft. Cardi B (Official Music Video).mp3"
                             type="audio/mpeg">
+
                     Your browser does not support audio playback.
+
                 </audio>
+
+                <button type="button">
+                    Add to Playlist
+                </button>
+
             </article>
 
+
+            <!-- Song 5 -->
+
             <article>
+
                 <figure>
-                    <img src="Pics/TD_LN.png" alt="Lijemregne New album cover">
+
+                    <img src="Pics/TD_LN.png"
+                         alt="Lijemregne New album cover">
+
                     <figcaption>Lijemregne New</figcaption>
+
                 </figure>
 
                 <h3>Lijemregne New</h3>
-                <p>Artist: Tamrat Desta</p>
-                <p>Genre: Ethiopian Music</p>
 
-                <audio controls>
+                <p><strong>Artist:</strong> Tamrat Desta</p>
+
+                <p><strong>Genre:</strong> Ethiopian Music</p>
+
+                <audio controls preload="metadata">
+
                     <source src="Music/Lijemregne New.mp3"
                             type="audio/mpeg">
+
                     Your browser does not support audio playback.
+
                 </audio>
+
+                <button type="button">
+                    Add to Playlist
+                </button>
+
             </article>
+
         </section>
+
+
+        <!-- ==================== LEASED MUSIC ==================== -->
 
         <section id="leased">
-            <header>
-                <h2>Leased Music</h2>
-                <p>Manage your leased songs and track their expiration dates.</p>
-            </header>
+
+            <h2>Leased Music</h2>
+
+            <p>
+                View your leased songs, check their expiration dates,
+                and manage your leasing services.
+            </p>
 
             <table>
-                <caption>Your leased music collection</caption>
+
+                <caption>
+                    Sample leased music information
+                </caption>
 
                 <thead>
+
                     <tr>
+
                         <th scope="col">Song</th>
+
                         <th scope="col">Artist</th>
+
                         <th scope="col">Lease Start</th>
+
                         <th scope="col">Lease Expiry</th>
+
                         <th scope="col">Status</th>
+
                         <th scope="col">Action</th>
+
                     </tr>
+
                 </thead>
 
                 <tbody>
+
                     <tr>
+
                         <td>Bemen Kal</td>
+
                         <td>Mastewal Eyayu</td>
-                        <td><time datetime="2026-11-20">Nov 20, 2026</time></td>
-                        <td><time datetime="2026-12-30">Dec 30, 2026</time></td>
+
+                        <td>
+                            <time datetime="2027-01-01">
+                                Jan 1, 2027
+                            </time>
+                        </td>
+
+                        <td>
+                            <time datetime="2027-01-08">
+                                Jan 8, 2027
+                            </time>
+                        </td>
+
                         <td>Active</td>
-                        <td><button type="button">Renew Lease</button></td>
+
+                        <td>
+                            <button type="button">
+                                Renew Lease
+                            </button>
+                        </td>
+
                     </tr>
 
+
                     <tr>
+
                         <td>Embi</td>
+
                         <td>Mastewal Eyayu</td>
-                        <td><time datetime="2026-11-15">Nov 15, 2026</time></td>
-                        <td><time datetime="2026-12-25">Dec 25, 2026</time></td>
+
+                        <td>
+                            <time datetime="2027-01-01">
+                                Jan 1, 2027
+                            </time>
+                        </td>
+
+                        <td>
+                            <time datetime="2027-01-07">
+                                Jan 7, 2027
+                            </time>
+                        </td>
+
                         <td>Active</td>
-                        <td><button type="button">Renew Lease</button></td>
+
+                        <td>
+                            <button type="button">
+                                Renew Lease
+                            </button>
+                        </td>
+
                     </tr>
 
+
                     <tr>
+
                         <td>Lijemregne New</td>
+
                         <td>Tamrat Desta</td>
-                        <td><time datetime="2026-10-20">Oct 20, 2026</time></td>
-                        <td><time datetime="2026-11-25">Nov 25, 2026</time></td>
+
+                        <td>
+                            <time datetime="2026-12-25">
+                                Dec 25, 2026
+                            </time>
+                        </td>
+
+                        <td>
+                            <time datetime="2027-01-01">
+                                Jan 1, 2027
+                            </time>
+                        </td>
+
                         <td>Expiring Soon</td>
-                        <td><button type="button">Renew Lease</button></td>
+
+                        <td>
+                            <button type="button">
+                                Renew Lease
+                            </button>
+                        </td>
+
                     </tr>
+
                 </tbody>
+
             </table>
-            <p><small>Lease renewal buttons are demonstration controls.</small></p>
+
+            <p>
+                <small>
+                    The lease information above is sample data
+                    for demonstrating the interface.
+                </small>
+            </p>
+
+            <a href="profile.html#plans">
+                Explore Leasing Options
+            </a>
+
         </section>
+
+
+        <!-- ==================== DOWNLOADED MUSIC ==================== -->
 
         <section id="downloads">
-            <header>
-                <h2>Downloaded Music</h2>
-                <p>Enjoy your music offline anytime.</p>
-            </header>
 
-            <h3>Your Downloads</h3>
+            <h2>Downloaded Music</h2>
+
+            <p>
+                Access your downloaded songs and manage your
+                offline music collection.
+            </p>
+
+            <p>
+                <strong>Note:</strong>
+                Music downloading and offline listening are
+                Premium subscription features.
+            </p>
+
 
             <table>
-                <caption>Downloaded songs</caption>
+
+                <caption>
+                    Your downloaded music
+                </caption>
 
                 <thead>
+
                     <tr>
+
                         <th scope="col">Song</th>
+
                         <th scope="col">Artist</th>
+
                         <th scope="col">Format</th>
+
                         <th scope="col">Action</th>
+
                     </tr>
+
                 </thead>
 
                 <tbody>
-                    <tr>
-                        <td>Bemen Kal</td>
-                        <td>Mastewal Eyayu</td>
-                        <td>MP3</td>
-                        <td><button type="button">Remove</button></td>
-                    </tr>
 
                     <tr>
-                        <td>Monalisa</td>
-                        <td>LOJAY X SARZ</td>
+
+                        <td>Bemen Kal</td>
+
+                        <td>Mastewal Eyayu</td>
+
                         <td>MP3</td>
-                        <td><button type="button">Remove</button></td>
+
+                        <td>
+                            <button type="button">
+                                Remove
+                            </button>
+                        </td>
+
                     </tr>
+
+
+                    <tr>
+
+                        <td>Monalisa</td>
+
+                        <td>LOJAY X SARZ</td>
+
+                        <td>MP3</td>
+
+                        <td>
+                            <button type="button">
+                                Remove
+                            </button>
+                        </td>
+
+                    </tr>
+
                 </tbody>
+
             </table>
 
-            <p><small>Remove buttons are demonstration controls.</small></p>
+            <p>
+                <small>
+                    Download management controls will be implemented
+                    using JavaScript. The listed downloads are
+                    demonstration data.
+                </small>
+            </p>
 
-            <article>
-                <h3>Download More Music</h3>
-                <p>Explore our music collection to discover more songs.</p>
-                <a href="Home.html#Music">Explore Music</a>
-            </article>
+            <a href="home.html#music">
+                Discover More Music
+            </a>
+
+            <a href="profile.html#plans">
+                Explore Premium
+            </a>
+
         </section>
 
+
+        <!-- ==================== FREE LISTENING ==================== -->
+
         <section id="free-listening">
-            <header>
-                <h2>Free Listening Plan</h2>
-                <p>Keep track of your monthly free music allowance.</p>
-            </header>
+
+            <h2>Free Listening Plan</h2>
+
+            <p>
+                Keep track of the music records available
+                in your monthly free allowance.
+            </p>
+
 
             <article>
+
                 <h3>Monthly Usage</h3>
 
                 <label for="listening-progress">
-                    Free songs used this month
+                    Free music records used this month
                 </label>
 
-                <progress id="listening-progress" value="12" max="30"></progress>
+                <progress id="listening-progress"
+                          value="18"
+                          max="30">
+                    18 out of 30
+                </progress>
 
-                <p>12 out of 30 free songs used.</p>
-                <p>18 free songs remaining this month.</p>
+                <p>
+                    <strong>18 of 30 records used.</strong>
+                </p>
+
+                <p>
+                    12 free records remaining this month.
+                </p>
+
             </article>
+
 
             <article>
+
                 <h3>About Your Free Plan</h3>
+
                 <ul>
-                    <li>You can listen to up to 30 free songs per month.</li>
-                    <li>Your allowance resets at the beginning of each month.</li>
-                    <li>Leasing or subscribing may provide additional access.</li>
+
+                    <li>
+                        You receive 30 free music records each month.
+                    </li>
+
+                    <li>
+                        One music record represents one song.
+                    </li>
+
+                    <li>
+                        Your monthly allowance resets at the
+                        beginning of the next month.
+                    </li>
+
+                    <li>
+                        You can purchase packages, lease music,
+                        or subscribe for additional access.
+                    </li>
+
                 </ul>
-                <a href="Home.html#Payment">Explore music packages</a>
+
+                <a href="home.html#plans">
+                    Explore Music Plans
+                </a>
+
             </article>
+
         </section>
 
+
+        <!-- ==================== LIBRARY HELP ==================== -->
+
         <section id="library-help">
+
             <h2>Library Help</h2>
 
+
             <details>
+
                 <summary>How do I create a playlist?</summary>
-                <p>Enter a playlist name and description in the playlist creation form, then submit your details.</p>
+
+                <p>
+                    Enter a playlist name and description in the
+                    Create a New Playlist section. Playlist
+                    creation will be handled using JavaScript.
+                </p>
+
             </details>
 
+
             <details>
+
+                <summary>Can I edit or delete my playlists?</summary>
+
+                <p>
+                    Yes. The playlist management interface provides
+                    options for editing and deleting playlists.
+                </p>
+
+            </details>
+
+
+            <details>
+
                 <summary>How do I renew leased music?</summary>
-                <p>Find your song in the Leased Music section and select the Renew Lease button.</p>
+
+                <p>
+                    Find your song in the Leased Music section
+                    and use the Renew Lease option.
+                </p>
+
             </details>
 
+
             <details>
+
                 <summary>Where can I find my downloaded songs?</summary>
-                <p>Your downloaded music is listed in the Downloaded Music section of your library.</p>
+
+                <p>
+                    Your downloaded music is displayed in the
+                    Downloaded Music section of your library.
+                    Downloads are a Premium feature.
+                </p>
+
             </details>
 
+
             <details>
+
                 <summary>How does free listening work?</summary>
-                <p>Your free listening section tracks the number of songs used against your monthly allowance.</p>
+
+                <p>
+                    The Free Plan provides 30 music records per
+                    month. One record represents one song.
+                </p>
+
             </details>
+
+
+            <details>
+
+                <summary>Can I organize songs into different playlists?</summary>
+
+                <p>
+                    Yes. You can create different playlists to
+                    organize your music according to your
+                    favorite artists, genres, or moods.
+                </p>
+
+            </details>
+
         </section>
 
     </main>
 
+
+    <!-- ==================== FOOTER ==================== -->
+
     <footer>
+
         <hr>
-        <address>
-            Spot Play - Music Made Simple
-        </address>
-        <p><small>&copy; 2026 Spot Play. All rights reserved.</small></p>
+
+        <h2>Spot Play - Music Made Simple</h2>
+
+        <p>
+            Discover music, organize your collection,
+            and enjoy your favorite Songs.
+        </p>
+
+        <p>
+            Developed by Group 5, Section A
+        </p>
+
+        <p>
+            Addis Ababa Science and Technology University (AASTU)
+        </p>
+
+
+        <nav aria-label="Footer navigation">
+
+            <ul>
+
+                <li><a href="home.html">Home</a></li>
+
+                <li><a href="library.html">Library</a></li>
+
+                <li><a href="profile.html">Profile</a></li>
+
+                <li><a href="setting.html">Settings</a></li>
+
+            </ul>
+
+        </nav>
+
+
+        <p>
+
+            <small>
+                &copy; <time datetime="2026">2026</time>
+                Spot Play. All rights reserved.
+            </small>
+
+        </p>
+
     </footer>
 
 </body>
