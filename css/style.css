@@ -283,3 +283,36 @@ body:has(#settings-content) > header form[role="search"] button:hover {
     color: var(--muted);
     margin-bottom: 16px;
 }
+/* ==========================================
+    SETTINGS PAGE - FORM FIELDS
+   ========================================== */
+
+#settings-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text);
+    font-weight: 500;
+}
+
+#settings-form input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="submit"]):not([type="reset"]),
+#settings-form select,
+#settings-form textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    outline: none;
+}
+
+#settings-form input:focus,
+#settings-form select:focus,
+#settings-form textarea:focus {
+    border-color: var(--green);
+}
+
+#settings-form select option {
+    background: var(--card);
+    color: var(--text);
+}
