@@ -176,3 +176,44 @@ body:has(#settings-content) > header nav a[aria-current="page"] {
     background: var(--green);
     color: var(--bg);
 }
+/* ==========================================
+    SETTINGS PAGE - SEARCH BAR
+   ========================================== */
+
+body:has(#settings-content) > header form[role="search"] {
+    grid-area: 1 / 2 / 3 / 3;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+body:has(#settings-content) > header form[role="search"] input {
+    flex: 1;
+    min-width: 0;
+    max-width: 480px;
+    height: 48px;
+    padding: 8px 24px;
+    background: transparent;
+    color: var(--text);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 32px;
+    outline: none;
+}
+
+body:has(#settings-content) > header form[role="search"] input:focus {
+    border-color: var(--green);
+}
+
+body:has(#settings-content) > header form[role="search"] button {
+    padding: 8px 32px;
+    background: var(--green);
+    color: var(--bg);
+    border: none;
+    border-radius: 32px;
+    font-weight: 600;
+    transition: transform 0.3s ease;
+}
+
+body:has(#settings-content) > header form[role="search"] button:hover {
+    transform: scale(1.05);
+}
