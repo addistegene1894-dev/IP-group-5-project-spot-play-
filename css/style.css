@@ -316,3 +316,27 @@ body:has(#settings-content) > header form[role="search"] button:hover {
     background: var(--card);
     color: var(--text);
 }
+/* ==========================================
+    SETTINGS PAGE - CHECKBOXES & SLIDERS
+   ========================================== */
+
+#settings-form input[type="checkbox"],
+#settings-form input[type="radio"] {
+    accent-color: var(--green);
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+#settings-form input[type="range"] {
+    width: 100%;
+    accent-color: var(--green);
+    cursor: pointer;
+}
+
+#settings-form input[type="checkbox"] + label,
+#settings-form input[type="radio"] + label {
+    display: inline;
+    cursor: pointer;
+}
