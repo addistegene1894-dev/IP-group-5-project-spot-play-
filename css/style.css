@@ -1,1 +1,57 @@
 /*this is a shared css folder to all team members */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* ==========================================
+   GLOBAL STYLES
+   ========================================== */
+
+:root {
+    --bg: #121212;
+    --card: #1E1E1E;
+    --text: #FFFFFF;
+    --muted: #B3B3B3;
+    --green: #1DB954;
+    --red: #F0445A;
+    --yellow: #FFC857;
+    --glass: rgba(40, 40, 40, 0.7);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
