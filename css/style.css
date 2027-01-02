@@ -448,3 +448,41 @@ body:has(#settings-content) > footer li {
     display: inline-block;
     margin: 8px;
 }
+/* ==========================================
+      FLOATING MUSIC PLAYER
+   ========================================== */
+
+.player {
+    position: fixed;
+    left: 240px;
+    right: 16px;
+    bottom: 16px;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 16px;
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    border-radius: 12px;
+    color-scheme: dark;
+}
+
+.player img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.player span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.player audio {
+    flex: 1;
+    min-width: 0;
+    height: 40px;
+}
