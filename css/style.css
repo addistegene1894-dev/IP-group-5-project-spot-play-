@@ -55,3 +55,30 @@ img {
     max-width: 100%;
     display: block;
 }
+/* ==========================================
+  SETTINGS PAGE - MAIN LAYOUT
+   ========================================== */
+
+body:has(#settings-content) {
+    padding: 16px 16px 128px;
+}
+
+#settings-content {
+    max-width: none;
+    margin: 0 0 0 224px;
+    padding: 32px;
+}
+
+#settings-content > h1 {
+    font-size: clamp(32px, 6vw, 72px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+#settings-content > p {
+    color: var(--muted);
+    max-width: none;
+    margin-top: 16px;
+    margin-bottom: 32px;
+}
