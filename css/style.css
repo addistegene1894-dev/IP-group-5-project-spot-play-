@@ -217,3 +217,41 @@ body:has(#settings-content) > header form[role="search"] button {
 body:has(#settings-content) > header form[role="search"] button:hover {
     transform: scale(1.05);
 }
+/* ==========================================
+     SETTINGS PAGE - SECTION NAVIGATION
+   ========================================== */
+
+#settings-content > nav {
+    display: block;
+    padding: 0;
+    margin-bottom: 32px;
+    background: none;
+    backdrop-filter: none;
+}
+
+#settings-content > nav h2 {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+#settings-content > nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+#settings-content > nav a {
+    display: block;
+    padding: 8px 16px;
+    color: var(--muted);
+    background: var(--card);
+    border-radius: 24px;
+    font-size: 14px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+#settings-content > nav a:hover {
+    background: var(--green);
+    color: var(--bg);
+}
