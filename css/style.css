@@ -408,3 +408,43 @@ body:has(#settings-content) > header form[role="search"] button:hover {
 #settings-help details a:hover {
     text-decoration: underline;
 }
+/* ==========================================
+    SETTINGS PAGE - FOOTER
+   ========================================== */
+
+body:has(#settings-content) > footer {
+    margin-top: 32px;
+    margin-left: 224px;
+    padding: 32px;
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    text-align: center;
+}
+
+body:has(#settings-content) > footer p {
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+body:has(#settings-content) > footer a {
+    color: var(--text);
+    margin: 0 8px;
+    transition: color 0.3s ease;
+}
+
+body:has(#settings-content) > footer a:hover {
+    color: var(--green);
+}
+
+body:has(#settings-content) > footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+}
+
+body:has(#settings-content) > footer li {
+    display: inline-block;
+    margin: 8px;
+}
