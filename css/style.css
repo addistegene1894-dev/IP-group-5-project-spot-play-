@@ -373,3 +373,38 @@ body:has(#settings-content) > header form[role="search"] button:hover {
     transform: translateY(-2px);
     opacity: 0.9;
 }
+/* ==========================================
+    SETTINGS PAGE - FAQ / HELP
+   ========================================== */
+
+#settings-help details {
+    padding: 16px;
+    margin-bottom: 16px;
+    background: var(--bg);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+#settings-help details:hover {
+    border-color: var(--green);
+}
+
+#settings-help summary {
+    color: var(--text);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#settings-help details p {
+    color: var(--muted);
+    margin-top: 16px;
+}
+
+#settings-help details a {
+    color: var(--green);
+}
+
+#settings-help details a:hover {
+    text-decoration: underline;
+}
