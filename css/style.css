@@ -340,3 +340,36 @@ body:has(#settings-content) > header form[role="search"] button:hover {
     display: inline;
     cursor: pointer;
 }
+/* ==========================================
+    SETTINGS PAGE - ACTION BUTTONS
+   ========================================== */
+
+#settings-form button,
+#settings-form input[type="submit"],
+#settings-form input[type="reset"] {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+#settings-form button[type="submit"],
+#settings-form input[type="submit"] {
+    background: var(--green);
+    color: var(--bg);
+}
+
+#settings-form button[type="reset"],
+#settings-form input[type="reset"] {
+    background: var(--yellow);
+    color: var(--bg);
+}
+
+#settings-form button:hover,
+#settings-form input[type="submit"]:hover,
+#settings-form input[type="reset"]:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
