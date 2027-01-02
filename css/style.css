@@ -486,3 +486,98 @@ body:has(#settings-content) > footer li {
     min-width: 0;
     height: 40px;
 }
+/* ==========================================
+    RESPONSIVE DESIGN - PHONES
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    body:has(#settings-content) {
+        padding: 8px 8px 160px;
+    }
+
+    body:has(#settings-content) > header {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-left: 0;
+        padding: 16px;
+    }
+
+    body:has(#settings-content) > header > * {
+        grid-area: auto;
+    }
+
+    body:has(#settings-content) > header nav {
+        position: static;
+        order: -1;
+        width: auto;
+        padding: 0;
+        background: none;
+    }
+
+    body:has(#settings-content) > header nav ul {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    body:has(#settings-content) > header nav a {
+        padding: 0 8px;
+        font-size: 14px;
+    }
+
+    body:has(#settings-content) > header form[role="search"] {
+        grid-area: auto;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    body:has(#settings-content) > header form[role="search"] input {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    #settings-content {
+        margin: 0;
+        padding: 24px 0;
+    }
+
+    #settings-content > h1 {
+        font-size: 28px;
+    }
+
+    #settings-content section {
+        padding: 16px;
+    }
+
+    #settings-content > nav {
+        padding: 0;
+        gap: 8px;
+    }
+
+    #settings-form button {
+        width: 100%;
+    }
+
+    body:has(#settings-content) > footer {
+        margin-left: 0;
+        padding: 16px;
+    }
+
+    .player {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .player audio {
+        flex-basis: 100%;
+    }
+}
+
+/* ==========================================
+   END OF SETTING CSS
+   ========================================== */
